@@ -23,8 +23,14 @@ const Header = () => {
             <Link to="/" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
               Home
             </Link>
+            <Link to="/about" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
+              About
+            </Link>
             <Link to="/features" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
               Features
+            </Link>
+            <Link to="/contact" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
+              Contact
             </Link>
             <Link to="/waitlist" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
               Join Waitlist
@@ -61,11 +67,25 @@ const Header = () => {
               Home
             </Link>
             <Link
+              to="/about"
+              className="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-lg transition-colors"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              About
+            </Link>
+            <Link
               to="/features"
               className="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-lg transition-colors"
               onClick={() => setIsMenuOpen(false)}
             >
               Features
+            </Link>
+            <Link
+              to="/contact"
+              className="block px-4 py-2 text-gray-700 hover:bg-gray-100 rounded-lg transition-colors"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Contact
             </Link>
             <Link
               to="/waitlist"
