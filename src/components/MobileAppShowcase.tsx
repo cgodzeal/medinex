@@ -1,5 +1,4 @@
-
-import { Smartphone, Download } from 'lucide-react';
+import { Smartphone, Download, MessageSquare } from 'lucide-react';
 
 const MobileAppShowcase = () => {
   return (
