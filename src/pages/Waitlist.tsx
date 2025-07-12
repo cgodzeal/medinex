@@ -1,6 +1,7 @@
 
 import { useState } from 'react';
 import { useToast } from '@/hooks/use-toast';
+import { supabase } from '@/integrations/supabase/client';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Building2, Phone, Mail, User, MapPin } from 'lucide-react';
@@ -16,28 +17,62 @@ const Waitlist = () => {
     location: '',
     message: ''
   });
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setIsSubmitting(true);
     
-    // Simulate form submission
-    console.log('Waitlist form submitted:', formData);
-    
-    toast({
-      title: "Successfully joined the waitlist!",
-      description: "We'll contact you soon with more information about Medinex.",
-    });
+    try {
+      console.log('Submitting waitlist form:', formData);
+      
+      const { error } = await supabase
+        .from('waitlist')
+        .insert({
+          facility_name: formData.facilityName,
+          facility_type: formData.facilityType,
+          contact_name: formData.contactName,
+          email: formData.email,
+          phone: formData.phone,
+          location: formData.location,
+          message: formData.message || null
+        });
 
-    // Reset form
-    setFormData({
-      facilityName: '',
-      facilityType: '',
-      contactName: '',
-      email: '',
-      phone: '',
-      location: '',
-      message: ''
-    });
+      if (error) {
+        console.error('Supabase error:', error);
+        toast({
+          title: "Error submitting form",
+          description: "There was an issue submitting your waitlist application. Please try again.",
+          variant: "destructive",
+        });
+        return;
+      }
+
+      toast({
+        title: "Successfully joined the waitlist!",
+        description: "We'll contact you soon with more information about Medinex.",
+      });
+
+      // Reset form
+      setFormData({
+        facilityName: '',
+        facilityType: '',
+        contactName: '',
+        email: '',
+        phone: '',
+        location: '',
+        message: ''
+      });
+    } catch (error) {
+      console.error('Unexpected error:', error);
+      toast({
+        title: "Error submitting form",
+        description: "There was an unexpected error. Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
@@ -85,6 +120,7 @@ const Waitlist = () => {
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                     placeholder="Enter your facility name"
+                    disabled={isSubmitting}
                   />
                 </div>
 
@@ -99,6 +135,7 @@ const Waitlist = () => {
                     value={formData.facilityType}
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                    disabled={isSubmitting}
                   >
                     <option value="">Select facility type</option>
                     <option value="hospital">Hospital</option>
@@ -125,6 +162,7 @@ const Waitlist = () => {
                       onChange={handleInputChange}
                       className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                       placeholder="City, State (e.g., Lagos, Lagos State)"
+                      disabled={isSubmitting}
                     />
                   </div>
                 </div>
@@ -152,6 +190,7 @@ const Waitlist = () => {
                     onChange={handleInputChange}
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                     placeholder="Full name"
+                    disabled={isSubmitting}
                   />
                 </div>
 
@@ -170,6 +209,7 @@ const Waitlist = () => {
                       onChange={handleInputChange}
                       className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                       placeholder="+234 XXX XXX XXXX"
+                      disabled={isSubmitting}
                     />
                   </div>
                 </div>
@@ -189,6 +229,7 @@ const Waitlist = () => {
                       onChange={handleInputChange}
                       className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                       placeholder="contact@yourfacility.com"
+                      disabled={isSubmitting}
                     />
                   </div>
                 </div>
@@ -208,6 +249,7 @@ const Waitlist = () => {
                 onChange={handleInputChange}
                 className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                 placeholder="Tell us about your specific needs or questions about Medinex..."
+                disabled={isSubmitting}
               />
             </div>
 
@@ -215,9 +257,10 @@ const Waitlist = () => {
             <div className="flex justify-center">
               <button
                 type="submit"
-                className="bg-blue-600 text-white px-12 py-4 rounded-lg hover:bg-blue-700 transition-colors font-semibold text-lg shadow-lg"
+                disabled={isSubmitting}
+                className="bg-blue-600 text-white px-12 py-4 rounded-lg hover:bg-blue-700 transition-colors font-semibold text-lg shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
               >
-                Join Waitlist
+                {isSubmitting ? 'Submitting...' : 'Join Waitlist'}
               </button>
             </div>
           </form>
