@@ -1,4 +1,3 @@
-
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Heart, Users, Target, Award, Globe, Shield } from 'lucide-react';
@@ -33,9 +32,7 @@ const About = () => {
               </div>
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Our Mission</h2>
               <p className="text-lg text-gray-600 leading-relaxed">
-                To create a unified healthcare ecosystem in Nigeria where patient records are seamlessly 
-                shared between hospitals, clinics, pharmacies, and laboratories, enabling better patient 
-                care and improved health outcomes across the country.
+                To empower healthcare providers and patients across Nigeria with secure, accessible, and unified medical records that improve diagnosis, treatment, and continuity of care through innovative digital health solutions.
               </p>
             </div>
             
@@ -45,9 +42,7 @@ const About = () => {
               </div>
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Our Vision</h2>
               <p className="text-lg text-gray-600 leading-relaxed">
-                To become Africa's leading healthcare technology platform, setting the standard for 
-                digital health innovation and making quality healthcare accessible to everyone, 
-                regardless of their location or economic status.
+                To become Nigeria's leading digital health infrastructure—connecting every clinic, hospital, and lab through a seamless patient information system that drives smarter healthcare decisions, nationwide health equity, and life-saving outcomes.
               </p>
             </div>
           </div>
