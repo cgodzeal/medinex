@@ -104,30 +104,44 @@ const About = () => {
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Meet Our Team</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Healthcare professionals and technology experts working together to transform Nigerian healthcare
+              Experienced professionals working together to transform Nigerian healthcare
             </p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
               <div className="bg-gray-200 w-24 h-24 rounded-full mx-auto mb-6"></div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Dr. Adebayo Ogundimu</h3>
-              <p className="text-blue-600 font-medium mb-3">Co-Founder & Chief Medical Officer</p>
-              <p className="text-gray-600">15+ years in healthcare administration and digital health innovation.</p>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">Keston Agboro</h3>
+              <p className="text-blue-600 font-medium mb-3">CEO</p>
+              <p className="text-gray-600">With years of experience in business management and building start ups.</p>
             </div>
             
             <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
               <div className="bg-gray-200 w-24 h-24 rounded-full mx-auto mb-6"></div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Chioma Okwudili</h3>
-              <p className="text-blue-600 font-medium mb-3">Co-Founder & CEO</p>
-              <p className="text-gray-600">Former healthcare consultant with expertise in health technology systems.</p>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">Otu Godszeal</h3>
+              <p className="text-blue-600 font-medium mb-3">COO</p>
+              <p className="text-gray-600">With years of experience in product management and leading teams.</p>
             </div>
             
             <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
               <div className="bg-gray-200 w-24 h-24 rounded-full mx-auto mb-6"></div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Kelechi Nwosu</h3>
-              <p className="text-blue-600 font-medium mb-3">Chief Technology Officer</p>
-              <p className="text-gray-600">Software architect with 10+ years building scalable healthcare platforms.</p>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">Bryan Ugbosu</h3>
+              <p className="text-blue-600 font-medium mb-3">CTO</p>
+              <p className="text-gray-600">With years of experience building products.</p>
+            </div>
+            
+            <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
+              <div className="bg-gray-200 w-24 h-24 rounded-full mx-auto mb-6"></div>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">Chioma Ekwulugo</h3>
+              <p className="text-blue-600 font-medium mb-3">Team Lead Product Design and User Experience</p>
+              <p className="text-gray-600">With hands on desk experience in turning ideas into designs.</p>
+            </div>
+            
+            <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
+              <div className="bg-gray-200 w-24 h-24 rounded-full mx-auto mb-6"></div>
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">Delvin Agboro</h3>
+              <p className="text-blue-600 font-medium mb-3">Team Lead Data Protection and Management</p>
+              <p className="text-gray-600">With years in data management and product development.</p>
             </div>
           </div>
         </div>
