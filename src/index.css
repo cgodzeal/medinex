@@ -6,6 +6,37 @@
 All colors MUST be HSL.
 */
 
+/* Mobile-first responsive typography and spacing */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+}
+
+/* Responsive utilities */
+@layer utilities {
+  .text-responsive-xs { @apply text-sm sm:text-base; }
+  .text-responsive-sm { @apply text-base sm:text-lg; }
+  .text-responsive-base { @apply text-lg sm:text-xl; }
+  .text-responsive-lg { @apply text-xl sm:text-2xl; }
+  .text-responsive-xl { @apply text-2xl sm:text-3xl; }
+  .text-responsive-2xl { @apply text-3xl sm:text-4xl; }
+  .text-responsive-3xl { @apply text-4xl sm:text-5xl md:text-6xl; }
+  
+  .px-responsive { @apply px-4 sm:px-6 lg:px-8; }
+  .py-responsive { @apply py-8 sm:py-12 lg:py-16; }
+  .gap-responsive { @apply gap-4 sm:gap-6 lg:gap-8; }
+  
+  .container-responsive { @apply max-w-7xl mx-auto px-responsive; }
+}
+
 @layer base {
   :root {
     --background: 0 0% 100%;

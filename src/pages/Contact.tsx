@@ -90,13 +90,13 @@ const Contact = () => {
       <Header />
       
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-blue-600 to-blue-800 text-white py-16 md:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="bg-gradient-to-br from-blue-600 to-blue-800 text-white py-12 sm:py-16 md:py-24">
+        <div className="container-responsive">
           <div className="text-center">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6">
+            <h1 className="text-responsive-3xl font-bold mb-4 sm:mb-6">
               Contact Us
             </h1>
-            <p className="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto">
+            <p className="text-responsive-base md:text-2xl text-blue-100 max-w-3xl mx-auto">
               Get in touch with our team. We're here to help transform your healthcare facility.
             </p>
           </div>
@@ -104,16 +104,16 @@ const Contact = () => {
       </section>
 
       {/* Contact Content */}
-      <section className="py-16 md:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-16">
+      <section className="py-responsive">
+        <div className="container-responsive">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
             
             {/* Contact Information */}
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8">
+              <h2 className="text-responsive-2xl font-bold text-gray-900 mb-6 sm:mb-8">
                 Let's Connect
               </h2>
-              <p className="text-lg text-gray-600 mb-8">
+              <p className="text-base sm:text-lg text-gray-600 mb-6 sm:mb-8">
                 Ready to revolutionize your healthcare facility? Our team is here to guide you through 
                 the Medinex platform and help you get started.
               </p>
@@ -170,11 +170,11 @@ const Contact = () => {
             </div>
 
             {/* Contact Form */}
-            <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">Send us a Message</h3>
+            <div className="bg-white rounded-2xl shadow-xl p-6 sm:p-8 md:p-12">
+              <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4 sm:mb-6">Send us a Message</h3>
               
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                   <div>
                     <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
                       Full Name *
@@ -281,42 +281,42 @@ const Contact = () => {
       </section>
 
       {/* FAQ Section */}
-      <section className="bg-white py-16 md:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+      <section className="bg-white py-responsive">
+        <div className="container-responsive">
+          <div className="text-center mb-8 sm:mb-12">
+            <h2 className="text-responsive-2xl font-bold text-gray-900 mb-4">
               Frequently Asked Questions
             </h2>
-            <p className="text-xl text-gray-600">
+            <p className="text-responsive-base text-gray-600">
               Quick answers to common questions
             </p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div>
-              <h3 className="text-lg font-semibold text-gray-900 mb-3">How long does implementation take?</h3>
-              <p className="text-gray-600">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
+            <div className="p-4 sm:p-6 bg-gray-50 rounded-lg">
+              <h3 className="text-base sm:text-lg font-semibold text-gray-900 mb-2 sm:mb-3">How long does implementation take?</h3>
+              <p className="text-sm sm:text-base text-gray-600">
                 Most facilities are up and running within 2-4 weeks, depending on size and complexity.
               </p>
             </div>
             
-            <div>
-              <h3 className="text-lg font-semibold text-gray-900 mb-3">Is my data secure?</h3>
-              <p className="text-gray-600">
+            <div className="p-4 sm:p-6 bg-gray-50 rounded-lg">
+              <h3 className="text-base sm:text-lg font-semibold text-gray-900 mb-2 sm:mb-3">Is my data secure?</h3>
+              <p className="text-sm sm:text-base text-gray-600">
                 Yes, we use bank-level encryption and comply with international healthcare data standards.
               </p>
             </div>
             
-            <div>
-              <h3 className="text-lg font-semibtml text-gray-900 mb-3">Do you offer training?</h3>
-              <p className="text-gray-600">
+            <div className="p-4 sm:p-6 bg-gray-50 rounded-lg">
+              <h3 className="text-base sm:text-lg font-semibold text-gray-900 mb-2 sm:mb-3">Do you offer training?</h3>
+              <p className="text-sm sm:text-base text-gray-600">
                 Absolutely! We provide comprehensive training for all staff members and ongoing support.
               </p>
             </div>
             
-            <div>
-              <h3 className="text-lg font-semibold text-gray-900 mb-3">What's the pricing structure?</h3>
-              <p className="text-gray-600">
+            <div className="p-4 sm:p-6 bg-gray-50 rounded-lg">
+              <h3 className="text-base sm:text-lg font-semibold text-gray-900 mb-2 sm:mb-3">What's the pricing structure?</h3>
+              <p className="text-sm sm:text-base text-gray-600">
                 We offer flexible pricing based on facility size and features needed. Contact us for a custom quote.
               </p>
             </div>

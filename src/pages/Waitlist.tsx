@@ -96,27 +96,27 @@ const Waitlist = () => {
     <div className="min-h-screen bg-gray-50">
       <Header />
       
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+      <div className="container-responsive py-12 sm:py-16">
+        <div className="text-center mb-8 sm:mb-12">
+          <h1 className="text-responsive-3xl font-bold text-gray-900 mb-4">
             Join the Medinex Waitlist
           </h1>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-responsive-base text-gray-600 max-w-3xl mx-auto">
             Be among the first healthcare facilities in Nigeria to experience our unified patient records platform. 
             We're launching soon and would love to have you on board.
           </p>
         </div>
 
-        <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
-          <form onSubmit={handleSubmit} className="space-y-8">
+        <div className="bg-white rounded-2xl shadow-xl p-6 sm:p-8 md:p-12">
+          <form onSubmit={handleSubmit} className="space-y-6 sm:space-y-8">
             {/* Facility Information */}
             <div>
-              <h2 className="text-2xl font-semibold text-gray-900 mb-6 flex items-center">
-                <Building2 className="mr-3 h-6 w-6 text-blue-600" />
+              <h2 className="text-xl sm:text-2xl font-semibold text-gray-900 mb-4 sm:mb-6 flex items-center">
+                <Building2 className="mr-2 sm:mr-3 h-5 w-5 sm:h-6 sm:w-6 text-blue-600" />
                 Facility Information
               </h2>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                 <div>
                   <label htmlFor="facilityName" className="block text-sm font-medium text-gray-700 mb-2">
                     Facility Name *
@@ -157,7 +157,7 @@ const Waitlist = () => {
                   </select>
                 </div>
 
-                <div className="md:col-span-2">
+                <div className="sm:col-span-2">
                   <label htmlFor="location" className="block text-sm font-medium text-gray-700 mb-2">
                     Location *
                   </label>
@@ -181,12 +181,12 @@ const Waitlist = () => {
 
             {/* Contact Information */}
             <div>
-              <h2 className="text-2xl font-semibold text-gray-900 mb-6 flex items-center">
-                <User className="mr-3 h-6 w-6 text-blue-600" />
+              <h2 className="text-xl sm:text-2xl font-semibold text-gray-900 mb-4 sm:mb-6 flex items-center">
+                <User className="mr-2 sm:mr-3 h-5 w-5 sm:h-6 sm:w-6 text-blue-600" />
                 Contact Information
               </h2>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                 <div>
                   <label htmlFor="contactName" className="block text-sm font-medium text-gray-700 mb-2">
                     Contact Person *
@@ -224,7 +224,7 @@ const Waitlist = () => {
                   </div>
                 </div>
 
-                <div className="md:col-span-2">
+                <div className="sm:col-span-2">
                   <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
                     Email Address *
                   </label>
@@ -268,7 +268,7 @@ const Waitlist = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="bg-blue-600 text-white px-12 py-4 rounded-lg hover:bg-blue-700 transition-colors font-semibold text-lg shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full sm:w-auto bg-blue-600 text-white px-8 sm:px-12 py-3 sm:py-4 rounded-lg hover:bg-blue-700 transition-colors font-semibold text-base sm:text-lg shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {isSubmitting ? 'Submitting...' : 'Join Waitlist'}
               </button>
@@ -277,29 +277,29 @@ const Waitlist = () => {
         </div>
 
         {/* Benefits Section */}
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8">
           <div className="text-center">
-            <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-              <Building2 className="h-8 w-8 text-blue-600" />
+            <div className="bg-blue-100 w-12 h-12 sm:w-16 sm:h-16 rounded-full flex items-center justify-center mx-auto mb-3 sm:mb-4">
+              <Building2 className="h-6 w-6 sm:h-8 sm:w-8 text-blue-600" />
             </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-2">Early Access</h3>
-            <p className="text-gray-600">Get priority access to Medinex when we launch</p>
+            <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mb-2">Early Access</h3>
+            <p className="text-sm sm:text-base text-gray-600">Get priority access to Medinex when we launch</p>
           </div>
           
           <div className="text-center">
-            <div className="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-              <User className="h-8 w-8 text-green-600" />
+            <div className="bg-green-100 w-12 h-12 sm:w-16 sm:h-16 rounded-full flex items-center justify-center mx-auto mb-3 sm:mb-4">
+              <User className="h-6 w-6 sm:h-8 sm:w-8 text-green-600" />
             </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-2">Personalized Setup</h3>
-            <p className="text-gray-600">Dedicated onboarding tailored to your facility</p>
+            <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mb-2">Personalized Setup</h3>
+            <p className="text-sm sm:text-base text-gray-600">Dedicated onboarding tailored to your facility</p>
           </div>
           
           <div className="text-center">
-            <div className="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-              <Phone className="h-8 w-8 text-purple-600" />
+            <div className="bg-purple-100 w-12 h-12 sm:w-16 sm:h-16 rounded-full flex items-center justify-center mx-auto mb-3 sm:mb-4">
+              <Phone className="h-6 w-6 sm:h-8 sm:w-8 text-purple-600" />
             </div>
-            <h3 className="text-xl font-semibold text-gray-900 mb-2">Direct Support</h3>
-            <p className="text-gray-600">Direct line to our team for questions and support</p>
+            <h3 className="text-lg sm:text-xl font-semibold text-gray-900 mb-2">Direct Support</h3>
+            <p className="text-sm sm:text-base text-gray-600">Direct line to our team for questions and support</p>
           </div>
         </div>
       </div>
