@@ -48,6 +48,16 @@ const Waitlist = () => {
         return;
       }
 
+      // Send email notification
+      try {
+        await supabase.functions.invoke('send-waitlist-email', {
+          body: formData
+        });
+      } catch (emailError) {
+        console.error('Email sending error:', emailError);
+        // Don't fail the form submission if email fails
+      }
+
       toast({
         title: "Successfully joined the waitlist!",
         description: "We'll contact you soon with more information about Medinex.",

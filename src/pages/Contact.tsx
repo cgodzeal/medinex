@@ -44,6 +44,16 @@ const Contact = () => {
         return;
       }
 
+      // Send email notification
+      try {
+        await supabase.functions.invoke('send-contact-email', {
+          body: formData
+        });
+      } catch (emailError) {
+        console.error('Email sending error:', emailError);
+        // Don't fail the form submission if email fails
+      }
+
       toast({
         title: "Message sent successfully!",
         description: "We'll get back to you within 24 hours.",
