@@ -61,8 +61,12 @@ const About = () => {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="text-center p-6">
-              <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Heart className="h-8 w-8 text-blue-600" />
+              <div className="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 p-2">
+                <img 
+                  src="/lovable-uploads/f78c4d3f-f40a-4c74-adbd-64f486b76cf4.png" 
+                  alt="Medinex Logo" 
+                  className="h-8 w-8 object-contain"
+                />
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-3">Patient-Centered</h3>
               <p className="text-gray-600">

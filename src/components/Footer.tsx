@@ -10,10 +10,11 @@ const Footer = () => {
           {/* Company Info */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
-              <div className="bg-blue-600 p-2 rounded-lg">
-                <Heart className="h-6 w-6 text-white" />
-              </div>
-              <span className="text-2xl font-bold">Medinex</span>
+              <img 
+                src="/lovable-uploads/f78c4d3f-f40a-4c74-adbd-64f486b76cf4.png" 
+                alt="Medinex Logo" 
+                className="h-10 w-auto"
+              />
             </div>
             <p className="text-gray-400 mb-6 max-w-md">
               Connecting Nigeria's healthcare ecosystem through unified patient records, 
