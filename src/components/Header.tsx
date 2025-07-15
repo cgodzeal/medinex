@@ -11,11 +11,12 @@ const Header = () => {
       <div className="container-responsive">
         <div className="flex justify-between items-center h-14 sm:h-16">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2 shrink-0">
-            <div className="bg-blue-600 p-1.5 sm:p-2 rounded-lg">
-              <Heart className="h-5 w-5 sm:h-6 sm:w-6 text-white" />
-            </div>
-            <span className="text-xl sm:text-2xl font-bold text-gray-900">Medinex</span>
+          <Link to="/" className="flex items-center shrink-0">
+            <img 
+              src="/lovable-uploads/f78c4d3f-f40a-4c74-adbd-64f486b76cf4.png" 
+              alt="Medinex Logo" 
+              className="h-8 sm:h-10 w-auto"
+            />
           </Link>
 
           {/* Desktop Navigation */}
