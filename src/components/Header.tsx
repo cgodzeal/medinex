@@ -9,7 +9,7 @@ const Header = () => {
   return (
     <header className="bg-white shadow-sm sticky top-0 z-50 border-b border-gray-100">
       <div className="container-responsive">
-        <div className="flex justify-between items-center h-14 sm:h-16">
+        <div className="flex justify-between items-center h-[6rem] sm:h-[6.5rem]">
           {/* Logo */}
           <Link to="/" className="flex items-center shrink-0">
             <img 
