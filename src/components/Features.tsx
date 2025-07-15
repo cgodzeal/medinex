@@ -131,39 +131,6 @@ const Features = () => {
           ))}
         </div>
 
-        {/* Stats Section with African Healthcare Context */}
-        <div className="mt-16 sm:mt-20 bg-gradient-to-r from-gray-50 to-blue-50 rounded-2xl sm:rounded-3xl p-6 sm:p-12">
-          <div className="text-center mb-6 sm:mb-8">
-            <h3 className="text-responsive-xl font-bold text-gray-900 mb-2">
-              Transforming Healthcare Across Nigeria
-            </h3>
-            <p className="text-sm sm:text-base text-gray-600">
-              Making quality healthcare accessible to every Nigerian
-            </p>
-          </div>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 text-center">
-            <div className="group hover:scale-105 transition-transform duration-200">
-              <div className="text-2xl sm:text-4xl font-bold text-blue-600 mb-1 sm:mb-2">500+</div>
-              <div className="text-sm sm:text-base text-gray-600">Healthcare Facilities</div>
-              <div className="text-xs sm:text-sm text-gray-500 mt-1">Across 36 States</div>
-            </div>
-            <div className="group hover:scale-105 transition-transform duration-200">
-              <div className="text-2xl sm:text-4xl font-bold text-green-600 mb-1 sm:mb-2">50K+</div>
-              <div className="text-sm sm:text-base text-gray-600">Patients Served</div>
-              <div className="text-xs sm:text-sm text-gray-500 mt-1">From Lagos to Kano</div>
-            </div>
-            <div className="group hover:scale-105 transition-transform duration-200">
-              <div className="text-2xl sm:text-4xl font-bold text-purple-600 mb-1 sm:mb-2">24/7</div>
-              <div className="text-sm sm:text-base text-gray-600">Support Available</div>
-              <div className="text-xs sm:text-sm text-gray-500 mt-1">English & Local Languages</div>
-            </div>
-            <div className="group hover:scale-105 transition-transform duration-200">
-              <div className="text-2xl sm:text-4xl font-bold text-orange-600 mb-1 sm:mb-2">99.9%</div>
-              <div className="text-sm sm:text-base text-gray-600">Uptime Guarantee</div>
-              <div className="text-xs sm:text-sm text-gray-500 mt-1">Reliable Healthcare Access</div>
-            </div>
-          </div>
-        </div>
 
         {/* Enhanced CTA Section with African Healthcare Professionals */}
         <div className="mt-12 sm:mt-16 relative overflow-hidden rounded-2xl sm:rounded-3xl">

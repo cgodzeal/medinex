@@ -36,24 +36,6 @@ const Hero = () => {
             </Link>
           </div>
 
-          {/* Stats */}
-          <div className="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 max-w-4xl mx-auto">
-            <div className="bg-white rounded-xl p-4 sm:p-6 shadow-sm border">
-              <Users className="h-6 w-6 sm:h-8 sm:w-8 text-blue-600 mx-auto mb-2 sm:mb-3" />
-              <div className="text-xl sm:text-2xl font-bold text-gray-900">1000+</div>
-              <div className="text-sm sm:text-base text-gray-600">Healthcare Providers</div>
-            </div>
-            <div className="bg-white rounded-xl p-4 sm:p-6 shadow-sm border">
-              <Building2 className="h-6 w-6 sm:h-8 sm:w-8 text-green-600 mx-auto mb-2 sm:mb-3" />
-              <div className="text-xl sm:text-2xl font-bold text-gray-900">50+</div>
-              <div className="text-sm sm:text-base text-gray-600">Partner Facilities</div>
-            </div>
-            <div className="bg-white rounded-xl p-4 sm:p-6 shadow-sm border">
-              <MessageSquare className="h-6 w-6 sm:h-8 sm:w-8 text-purple-600 mx-auto mb-2 sm:mb-3" />
-              <div className="text-xl sm:text-2xl font-bold text-gray-900">24/7</div>
-              <div className="text-sm sm:text-base text-gray-600">Patient Support</div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
