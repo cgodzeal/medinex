@@ -15,7 +15,7 @@ const Header = () => {
             <img 
               src="/lovable-uploads/f78c4d3f-f40a-4c74-adbd-64f486b76cf4.png" 
               alt="Medinex Logo" 
-              className="h-12 sm:h-16 w-auto"
+              className="h-16 sm:h-20 w-auto"
             />
           </Link>
 
