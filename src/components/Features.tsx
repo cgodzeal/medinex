@@ -7,28 +7,28 @@ const Features = () => {
       title: "Secure Medical Records", 
       description: "Bank-level encryption ensures your medical data is protected and compliant with healthcare regulations.",
       color: "blue",
-      image: "/lovable-uploads/ac3e8967-c78f-4df0-b88f-1f4f5228cabb.png"
+      image: "https://images.unsplash.com/photo-1618498082410-b4aa22193b38?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
     },
     {
       icon: Users,
       title: "Unified Platform",
       description: "Connect hospitals, clinics, pharmacies, and labs on one integrated healthcare ecosystem.",
       color: "green", 
-      image: "/lovable-uploads/76711699-ce88-4aba-af46-34cc5c10e0b1.png"
+      image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
     },
     {
       icon: Calendar,
       title: "Smart Scheduling",
       description: "Book appointments across different facilities with real-time availability and automated reminders.",
       color: "purple",
-      image: "/lovable-uploads/028300f8-d689-4fca-9de6-9f426a35ced1.png"
+      image: "https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
     },
     {
       icon: MessageCircle,
       title: "Doctor Messaging",
       description: "Secure messaging with healthcare providers for consultations, follow-ups, and medical advice.",
       color: "orange",
-      image: "/lovable-uploads/dbf28e13-22ab-4f32-97b0-e473fbd6fe49.png"
+      image: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
     },
     {
       icon: FileText,
@@ -42,7 +42,7 @@ const Features = () => {
       title: "Provider Network",
       description: "Connected network of verified healthcare providers across Nigeria for comprehensive care.",
       color: "indigo",
-      image: "/lovable-uploads/748791f0-80cf-4892-b66c-aa6a011d6826.png"
+      image: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
     }
   ];
 
