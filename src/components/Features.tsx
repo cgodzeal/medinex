@@ -7,42 +7,42 @@ const Features = () => {
       title: "Secure Medical Records", 
       description: "Bank-level encryption ensures your medical data is protected and compliant with healthcare regulations.",
       color: "blue",
-      image: "https://images.unsplash.com/photo-1682687981630-cefe9cd73072?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+      image: "https://images.unsplash.com/photo-1618498082410-b4aa22193b38?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
     },
     {
       icon: Users,
       title: "Unified Platform",
       description: "Connect hospitals, clinics, pharmacies, and labs on one integrated healthcare ecosystem.",
       color: "green", 
-      image: "https://images.unsplash.com/photo-1690542388040-8e4e38250ad0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+      image: "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
     },
     {
       icon: Calendar,
       title: "Smart Scheduling",
       description: "Book appointments across different facilities with real-time availability and automated reminders.",
       color: "purple",
-      image: "https://images.unsplash.com/photo-1682687982029-5ef6d3d44f5d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+      image: "https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
     },
     {
       icon: MessageCircle,
       title: "Doctor Messaging",
       description: "Secure messaging with healthcare providers for consultations, follow-ups, and medical advice.",
       color: "orange",
-      image: "https://images.unsplash.com/photo-1682687981185-8b62f8b9ff6b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+      image: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
     },
     {
       icon: FileText,
       title: "Complete History",
       description: "Access your complete medical timeline including prescriptions, lab results, and treatment records.",
       color: "pink",
-      image: "https://images.unsplash.com/photo-1682687981907-170c006e3744?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+      image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
     },
     {
       icon: Stethoscope,
       title: "Provider Network",
       description: "Connected network of verified healthcare providers across Nigeria for comprehensive care.",
       color: "indigo",
-      image: "https://images.unsplash.com/photo-1682687982501-1e58ab814714?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+      image: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
     }
   ];
 
