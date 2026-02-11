@@ -20,19 +20,12 @@ const Hero = () => {
             and communicate with healthcare providers seamlessly.
           </p>
           
-          <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center max-w-md sm:max-w-none mx-auto">
-            <Link
-              to="/waitlist"
-              className="bg-blue-600 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg hover:bg-blue-700 transition-colors font-semibold text-base sm:text-lg inline-flex items-center justify-center group"
-            >
-              Join Our Waitlist
-              <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5 group-hover:translate-x-1 transition-transform" />
-            </Link>
+          <div className="mt-8 sm:mt-10 flex justify-center">
             <a
               href="https://hospitalrecords.lovable.app/auth"
               target="_blank"
               rel="noopener noreferrer"
-              className="border-2 border-blue-600 text-blue-600 px-6 sm:px-8 py-3 sm:py-4 rounded-lg hover:bg-blue-50 transition-colors font-semibold text-base sm:text-lg inline-block text-center"
+              className="bg-blue-600 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-lg hover:bg-blue-700 transition-colors font-semibold text-base sm:text-lg inline-block text-center"
             >
               Register Now
             </a>
