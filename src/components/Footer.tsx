@@ -1,106 +1,82 @@
-
-import { Heart, Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          {/* Company Info */}
-          <div className="col-span-1 md:col-span-2">
-            <div className="flex items-center space-x-2 mb-4">
-              <img 
-                src="/lovable-uploads/f78c4d3f-f40a-4c74-adbd-64f486b76cf4.png" 
-                alt="Medinex Logo" 
-                className="h-10 w-auto"
+    <footer className="bg-primary text-primary-foreground">
+      <div className="container-responsive py-16 sm:py-20">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 sm:gap-12">
+          {/* Brand */}
+          <div className="md:col-span-5">
+            <Link to="/" className="inline-block">
+              <img
+                src="/lovable-uploads/f78c4d3f-f40a-4c74-adbd-64f486b76cf4.png"
+                alt="Medinex Logo"
+                className="h-10 w-auto brightness-200"
               />
-            </div>
-            <p className="text-gray-400 mb-6 max-w-md">
-              Connecting Nigeria's healthcare ecosystem through unified patient records, 
-              seamless communication, and innovative technology solutions.
+            </Link>
+            <p className="mt-5 text-primary-foreground/50 max-w-sm leading-relaxed">
+              Connecting Nigeria's healthcare ecosystem through unified patient records,
+              seamless communication, and innovative technology.
             </p>
-            <div className="space-y-2">
-              <div className="flex items-center space-x-3">
-                <MapPin className="h-5 w-5 text-blue-400" />
-                <span className="text-gray-400">Lagos, Nigeria</span>
+            <div className="mt-6 space-y-3">
+              <div className="flex items-center gap-3 text-sm text-primary-foreground/40">
+                <MapPin className="h-4 w-4 text-secondary" />
+                Lagos, Nigeria
               </div>
-              <div className="flex items-center space-x-3">
-                <Mail className="h-5 w-5 text-blue-400" />
-                <span className="text-gray-400">hello@medinex.ng</span>
+              <div className="flex items-center gap-3 text-sm text-primary-foreground/40">
+                <Mail className="h-4 w-4 text-secondary" />
+                Medinexng@gmail.com
               </div>
-              <div className="flex items-center space-x-3">
-                <Phone className="h-5 w-5 text-blue-400" />
-                <span className="text-gray-400">+234 (0) 800 MEDINEX</span>
+              <div className="flex items-center gap-3 text-sm text-primary-foreground/40">
+                <Phone className="h-4 w-4 text-secondary" />
+                +234 (0) 800 MEDINEX
               </div>
             </div>
           </div>
 
-          {/* Quick Links */}
-          <div>
-            <h3 className="text-lg font-semibold mb-4">Quick Links</h3>
-            <ul className="space-y-2">
-              <li>
-                <Link to="/" className="text-gray-400 hover:text-white transition-colors">
-                  Home
-                </Link>
-              </li>
-              <li>
-                <Link to="/about" className="text-gray-400 hover:text-white transition-colors">
-                  About Us
-                </Link>
-              </li>
-              <li>
-                <Link to="/features" className="text-gray-400 hover:text-white transition-colors">
-                  Features
-                </Link>
-              </li>
-              <li>
-                <Link to="/contact" className="text-gray-400 hover:text-white transition-colors">
-                  Contact Us
-                </Link>
-              </li>
-              <li>
-                <Link to="/waitlist" className="text-gray-400 hover:text-white transition-colors">
-                  Join Waitlist
-                </Link>
-              </li>
+          {/* Links */}
+          <div className="md:col-span-3">
+            <h4 className="font-display font-semibold text-sm tracking-wide uppercase text-primary-foreground/30 mb-5">Company</h4>
+            <ul className="space-y-3">
+              {[
+                { to: '/', label: 'Home' },
+                { to: '/about', label: 'About' },
+                { to: '/features', label: 'Features' },
+                { to: '/contact', label: 'Contact' },
+              ].map((link) => (
+                <li key={link.to}>
+                  <Link to={link.to} className="text-sm text-primary-foreground/50 hover:text-secondary transition-colors">
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
-          {/* Support */}
-          <div>
-            <h3 className="text-lg font-semibold mb-4">Support</h3>
-            <ul className="space-y-2">
-              <li>
-                <Link to="/contact" className="text-gray-400 hover:text-white transition-colors">
-                  Help Center
-                </Link>
-              </li>
-              <li>
-                <Link to="/privacy" className="text-gray-400 hover:text-white transition-colors">
-                  Privacy Policy
-                </Link>
-              </li>
-              <li>
-                <Link to="/terms" className="text-gray-400 hover:text-white transition-colors">
-                  Terms of Service
-                </Link>
-              </li>
-              <li>
-                <Link to="/contact" className="text-gray-400 hover:text-white transition-colors">
-                  Contact Us
-                </Link>
-              </li>
+          <div className="md:col-span-3">
+            <h4 className="font-display font-semibold text-sm tracking-wide uppercase text-primary-foreground/30 mb-5">Legal</h4>
+            <ul className="space-y-3">
+              {[
+                { to: '/privacy', label: 'Privacy Policy' },
+                { to: '/terms', label: 'Terms of Service' },
+                { to: '/contact', label: 'Help Center' },
+              ].map((link) => (
+                <li key={link.to}>
+                  <Link to={link.to} className="text-sm text-primary-foreground/50 hover:text-secondary transition-colors">
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
 
-        <div className="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
-          <p className="text-gray-400 text-sm">
+        <div className="border-t border-primary-foreground/10 mt-14 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+          <p className="text-sm text-primary-foreground/30">
             © 2025 Medinex. All rights reserved.
           </p>
-          <p className="text-gray-400 text-sm mt-4 md:mt-0">
+          <p className="text-sm text-primary-foreground/30">
             Made with ❤️ for Nigeria's healthcare future
           </p>
         </div>
