@@ -28,12 +28,14 @@ const Hero = () => {
               Join Our Waitlist
               <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5 group-hover:translate-x-1 transition-transform" />
             </Link>
-            <Link
-              to="/features"
-              className="border-2 border-blue-600 text-blue-600 px-6 sm:px-8 py-3 sm:py-4 rounded-lg hover:bg-blue-50 transition-colors font-semibold text-base sm:text-lg"
+            <a
+              href="https://hospitalrecords.lovable.app/auth"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border-2 border-blue-600 text-blue-600 px-6 sm:px-8 py-3 sm:py-4 rounded-lg hover:bg-blue-50 transition-colors font-semibold text-base sm:text-lg inline-block text-center"
             >
-              Learn More
-            </Link>
+              Register Now
+            </a>
           </div>
 
         </div>
