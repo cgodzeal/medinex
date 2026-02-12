@@ -1,5 +1,8 @@
 import { Shield, Users, Calendar, MessageCircle, FileText, Stethoscope, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import messagesImg from '@/assets/messages-screenshot.jpg';
+import recordsImg from '@/assets/records-screenshot.jpg';
+import patientImg from '@/assets/patient-screenshot.jpg';
 
 const Features = () => {
   const features = [
@@ -35,6 +38,27 @@ const Features = () => {
     }
   ];
 
+  const showcases = [
+    {
+      title: "Patient Management",
+      description: "Complete patient profiles with medical history, vital signs, lab results, prescriptions, and AI-powered summaries — all in one view.",
+      image: patientImg,
+      alt: "Patient profile showing demographics, vitals, and quick action buttons for visits, lab tests, and prescriptions",
+    },
+    {
+      title: "Secure Messaging",
+      description: "HIPAA-compliant messaging between doctors, staff, and across departments. Keep all clinical communication in one secure place.",
+      image: messagesImg,
+      alt: "Messaging interface showing conversations between healthcare staff members",
+    },
+    {
+      title: "Visit Records & Vitals",
+      description: "Digitized visit records with vital signs tracking, doctor notes, and complete treatment timelines for every patient encounter.",
+      image: recordsImg,
+      alt: "Medical record showing visit details with vital signs including heart rate, temperature, and oxygen saturation",
+    },
+  ];
+
   return (
     <section id="features" className="py-20 sm:py-32 bg-background">
       <div className="container-responsive">
@@ -68,6 +92,35 @@ const Features = () => {
               <p className="text-muted-foreground leading-relaxed">
                 {feature.description}
               </p>
+            </div>
+          ))}
+        </div>
+
+        {/* Product Showcases */}
+        <div className="mt-24 sm:mt-32 space-y-20 sm:space-y-28">
+          {showcases.map((item, index) => (
+            <div
+              key={index}
+              className={`flex flex-col ${index % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'} gap-10 lg:gap-16 items-center`}
+            >
+              <div className="flex-1 max-w-lg">
+                <h3 className="font-display text-2xl sm:text-3xl font-bold text-foreground mb-4">
+                  {item.title}
+                </h3>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  {item.description}
+                </p>
+              </div>
+              <div className="flex-1 w-full">
+                <div className="rounded-2xl overflow-hidden border border-border shadow-xl">
+                  <img
+                    src={item.image}
+                    alt={item.alt}
+                    className="w-full h-auto"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
             </div>
           ))}
         </div>
