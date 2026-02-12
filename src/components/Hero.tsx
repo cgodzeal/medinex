@@ -1,4 +1,5 @@
-import { ArrowRight, Shield, Activity, Globe } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
+import dashboardImg from '@/assets/dashboard-screenshot.jpg';
 
 const Hero = () => {
   const stats = [
@@ -58,8 +59,18 @@ const Hero = () => {
           </div>
         </div>
 
+        {/* Product Screenshot */}
+        <div className="mt-16 sm:mt-20 rounded-2xl overflow-hidden border border-primary-foreground/10 shadow-2xl shadow-black/30">
+          <img
+            src={dashboardImg}
+            alt="Medinex hospital dashboard showing patient records, staff management, and hospital information"
+            className="w-full h-auto"
+            loading="eager"
+          />
+        </div>
+
         {/* Stats bar */}
-        <div className="mt-20 sm:mt-28 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-primary-foreground/10 pt-10">
+        <div className="mt-16 sm:mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-primary-foreground/10 pt-10">
           {stats.map((stat, i) => (
             <div key={i} className="animate-fade-in" style={{ animationDelay: `${i * 0.1}s` }}>
               <div className="font-display text-3xl sm:text-4xl font-bold text-secondary">{stat.value}</div>
