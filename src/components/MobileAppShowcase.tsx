@@ -1,5 +1,8 @@
-import { FileText, Calendar, MessageSquare, ArrowRight } from 'lucide-react';
+import { FileText, Calendar, MessageSquare, UserPlus, HeadphonesIcon, Settings } from 'lucide-react';
 import mobileAppImg from '@/assets/mobile-app-screenshot.jpg';
+import registrationImg from '@/assets/registration-screenshot.jpg';
+import supportImg from '@/assets/support-screenshot.jpg';
+import settingsImg from '@/assets/settings-screenshot.jpg';
 
 const MobileAppShowcase = () => {
   const capabilities = [
@@ -20,27 +23,35 @@ const MobileAppShowcase = () => {
     },
   ];
 
+  const mobileScreens = [
+    { image: mobileAppImg, alt: "Medinex mobile dashboard", label: "Dashboard" },
+    { image: registrationImg, alt: "Medinex registration flow with role selection", label: "Easy Onboarding" },
+    { image: supportImg, alt: "Live support chat with hospital information", label: "Live Support" },
+    { image: settingsImg, alt: "Account settings with profile picture management", label: "Account Settings" },
+  ];
+
   return (
     <section className="py-20 sm:py-32 bg-muted/50">
       <div className="container-responsive">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 sm:gap-16 items-center">
-          {/* Mobile App Screenshot */}
-           <div className="relative flex justify-center">
-             <div className="relative w-72 sm:w-80">
-               <div className="rounded-3xl overflow-hidden shadow-2xl shadow-primary/30 border-8 border-primary">
-                 <img
-                   src={mobileAppImg}
-                   alt="Medinex mobile app showing hospital dashboard with patient metrics and hospital information"
-                   className="w-full h-auto"
-                   loading="lazy"
-                 />
-               </div>
-               
-               {/* Decorative elements */}
-               <div className="absolute -top-8 -right-8 w-24 h-24 bg-accent/20 rounded-full blur-2xl"></div>
-               <div className="absolute -bottom-8 -left-8 w-32 h-32 bg-secondary/10 rounded-full blur-3xl"></div>
-             </div>
-           </div>
+          {/* Mobile App Screenshots Grid */}
+          <div className="relative flex justify-center">
+            <div className="grid grid-cols-2 gap-4 w-full max-w-md">
+              {mobileScreens.map((screen, i) => (
+                <div key={i} className="relative group">
+                  <div className="rounded-2xl overflow-hidden shadow-xl shadow-primary/10 border-4 border-primary/80 transition-transform duration-300 group-hover:-translate-y-1">
+                    <img
+                      src={screen.image}
+                      alt={screen.alt}
+                      className="w-full h-auto"
+                      loading="lazy"
+                    />
+                  </div>
+                  <p className="text-center text-sm font-medium text-muted-foreground mt-2">{screen.label}</p>
+                </div>
+              ))}
+            </div>
+          </div>
 
           {/* Features list */}
           <div>

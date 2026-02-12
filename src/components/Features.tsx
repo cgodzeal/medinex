@@ -3,6 +3,10 @@ import { Link } from 'react-router-dom';
 import messagesImg from '@/assets/messages-screenshot.jpg';
 import recordsImg from '@/assets/records-screenshot.jpg';
 import patientImg from '@/assets/patient-screenshot.jpg';
+import pharmacyImg from '@/assets/pharmacy-screenshot.jpg';
+import inventoryImg from '@/assets/inventory-screenshot.jpg';
+import financeImg from '@/assets/finance-screenshot.jpg';
+import staffImg from '@/assets/staff-screenshot.jpg';
 
 const Features = () => {
   const features = [
@@ -56,6 +60,30 @@ const Features = () => {
       description: "Digitized visit records with vital signs tracking, doctor notes, and complete treatment timelines for every patient encounter.",
       image: recordsImg,
       alt: "Medical record showing visit details with vital signs including heart rate, temperature, and oxygen saturation",
+    },
+    {
+      title: "Pharmacy & Prescriptions",
+      description: "Manage medicine inventory, prescriptions, and dispensing. View and dispense prescriptions created by doctors with a searchable queue.",
+      image: pharmacyImg,
+      alt: "Pharmacy module showing prescription queue with search and filter options",
+    },
+    {
+      title: "Inventory Management",
+      description: "Track stock levels, monitor inventory value, get low-stock alerts, and manage supplies across your facility in real time.",
+      image: inventoryImg,
+      alt: "Inventory management dashboard showing total items, stock value, and low stock alerts",
+    },
+    {
+      title: "Finance & Accounting",
+      description: "Complete billing, payments, expenses, and financial reporting. Track revenue, outstanding payments, and net position at a glance.",
+      image: financeImg,
+      alt: "Finance dashboard showing total revenue, outstanding bills, expenses, and net position",
+    },
+    {
+      title: "Staff Management",
+      description: "Approve or reject staff registration requests, manage roles, and oversee your entire medical team from one centralized view.",
+      image: staffImg,
+      alt: "Staff management showing approved team members with roles like Nurse, Accountant, and Inventory",
     },
   ];
 
