@@ -3,7 +3,7 @@ import Footer from '@/components/Footer';
 import teamGodszeal from '@/assets/team-godszeal.jpg';
 import teamMachill from '@/assets/team-machill.jpg';
 import teamKeston from '@/assets/team-keston.jpg';
-import teamDelvin from '@/assets/team-delvin.jpg';
+import teamChioma from '@/assets/team-chioma.jpg';
 
 const Team = () => {
   const founders = [
@@ -28,13 +28,13 @@ const Team = () => {
     {
       name: "Chioma Ekwulugo",
       role: "Team Lead Product Design and User Experience",
-      image: null,
+      image: teamChioma,
       bio: "With hands on desk experience in turning ideas into designs.",
     },
     {
-      name: "Delvin Keston",
-      role: "Team Lead Data Protection and Management",
-      image: teamDelvin,
+      name: "Cloud",
+      role: "Data Protection Management",
+      image: null,
       bio: "With years in data management and product development.",
     },
     {
