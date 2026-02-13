@@ -1,10 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Heart, Users, Target, Award, Globe, Shield } from 'lucide-react';
-import teamGodszeal from '@/assets/team-godszeal.jpg';
-import teamMachill from '@/assets/team-machill.jpg';
-import teamKeston from '@/assets/team-keston.jpg';
-import teamDelvin from '@/assets/team-delvin.jpg';
 
 const About = () => {
   return (
@@ -96,62 +92,6 @@ const About = () => {
               <p className="text-gray-600">
                 We believe in bringing healthcare providers together for better patient care.
               </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Team Section */}
-      <section className="py-16 md:py-24">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Meet Our Team</h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Experienced professionals working together to transform Nigerian healthcare
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
-              <img src={teamKeston} alt="Keston Agboro" className="w-24 h-24 rounded-full mx-auto mb-6 object-cover" />
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Keston Agboro</h3>
-              <p className="text-blue-600 font-medium mb-3">CEO</p>
-              <p className="text-gray-600">With years of experience in business management and building start ups.</p>
-            </div>
-            
-            <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
-              <img src={teamGodszeal} alt="Otu Godszeal" className="w-24 h-24 rounded-full mx-auto mb-6 object-cover" />
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Otu Godszeal</h3>
-              <p className="text-blue-600 font-medium mb-3">COO</p>
-              <p className="text-gray-600">With years of experience in product management and leading teams.</p>
-            </div>
-            
-            <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
-              <div className="bg-gray-200 w-24 h-24 rounded-full mx-auto mb-6"></div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Bryan Ugbosu</h3>
-              <p className="text-blue-600 font-medium mb-3">CTO</p>
-              <p className="text-gray-600">With years of experience building products.</p>
-            </div>
-            
-            <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
-              <div className="bg-gray-200 w-24 h-24 rounded-full mx-auto mb-6"></div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Chioma Ekwulugo</h3>
-              <p className="text-blue-600 font-medium mb-3">Team Lead Product Design and User Experience</p>
-              <p className="text-gray-600">With hands on desk experience in turning ideas into designs.</p>
-            </div>
-            
-            <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
-              <img src={teamDelvin} alt="Delvin Keston" className="w-24 h-24 rounded-full mx-auto mb-6 object-cover" />
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Delvin Keston</h3>
-              <p className="text-blue-600 font-medium mb-3">Team Lead Data Protection and Management</p>
-              <p className="text-gray-600">With years in data management and product development.</p>
-            </div>
-            
-            <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
-              <img src={teamMachill} alt="Machill Nwoko" className="w-24 h-24 rounded-full mx-auto mb-6 object-cover" />
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Machill Nwoko</h3>
-              <p className="text-blue-600 font-medium mb-3">CMO & Team Lead Customer Support</p>
-              <p className="text-gray-600">Experienced in marketing and customer relationship.</p>
             </div>
           </div>
         </div>
