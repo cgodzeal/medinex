@@ -1,7 +1,6 @@
 
 import Header from '@/components/Header';
 import Features from '@/components/Features';
-import MobileAppShowcase from '@/components/MobileAppShowcase';
 import Footer from '@/components/Footer';
 
 const FeaturesPage = () => {
@@ -9,7 +8,6 @@ const FeaturesPage = () => {
     <div className="min-h-screen">
       <Header />
       <Features />
-      <MobileAppShowcase />
       <Footer />
     </div>
   );
