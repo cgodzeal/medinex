@@ -1,6 +1,10 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Heart, Users, Target, Award, Globe, Shield } from 'lucide-react';
+import teamGodszeal from '@/assets/team-godszeal.jpg';
+import teamMachill from '@/assets/team-machill.jpg';
+import teamKeston from '@/assets/team-keston.jpg';
+import teamDelvin from '@/assets/team-delvin.jpg';
 
 const About = () => {
   return (
@@ -109,14 +113,14 @@ const About = () => {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
-              <div className="bg-gray-200 w-24 h-24 rounded-full mx-auto mb-6"></div>
+              <img src={teamKeston} alt="Keston Agboro" className="w-24 h-24 rounded-full mx-auto mb-6 object-cover" />
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Keston Agboro</h3>
               <p className="text-blue-600 font-medium mb-3">CEO</p>
               <p className="text-gray-600">With years of experience in business management and building start ups.</p>
             </div>
             
             <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
-              <div className="bg-gray-200 w-24 h-24 rounded-full mx-auto mb-6"></div>
+              <img src={teamGodszeal} alt="Otu Godszeal" className="w-24 h-24 rounded-full mx-auto mb-6 object-cover" />
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Otu Godszeal</h3>
               <p className="text-blue-600 font-medium mb-3">COO</p>
               <p className="text-gray-600">With years of experience in product management and leading teams.</p>
@@ -137,10 +141,17 @@ const About = () => {
             </div>
             
             <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
-              <div className="bg-gray-200 w-24 h-24 rounded-full mx-auto mb-6"></div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-2">Delvin Agboro</h3>
+              <img src={teamDelvin} alt="Delvin Keston" className="w-24 h-24 rounded-full mx-auto mb-6 object-cover" />
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">Delvin Keston</h3>
               <p className="text-blue-600 font-medium mb-3">Team Lead Data Protection and Management</p>
               <p className="text-gray-600">With years in data management and product development.</p>
+            </div>
+            
+            <div className="bg-white rounded-2xl shadow-lg p-8 text-center">
+              <img src={teamMachill} alt="Machill Nwoko" className="w-24 h-24 rounded-full mx-auto mb-6 object-cover" />
+              <h3 className="text-xl font-semibold text-gray-900 mb-2">Machill Nwoko</h3>
+              <p className="text-blue-600 font-medium mb-3">CMO & Team Lead Customer Support</p>
+              <p className="text-gray-600">Experienced in marketing and customer relationship.</p>
             </div>
           </div>
         </div>
