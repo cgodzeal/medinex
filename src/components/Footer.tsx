@@ -22,15 +22,15 @@ const Footer = () => {
             <div className="mt-6 space-y-3">
               <div className="flex items-center gap-3 text-sm text-primary-foreground/40">
                 <MapPin className="h-4 w-4 text-secondary" />
-                Lagos, Nigeria
+                13 Tunji Bello Street Awoyaya, Off Lekki-Epe Expressway, Lagos State, Nigeria
               </div>
               <div className="flex items-center gap-3 text-sm text-primary-foreground/40">
                 <Mail className="h-4 w-4 text-secondary" />
-                Medinexng@gmail.com
+                medinexng@gmail.com
               </div>
               <div className="flex items-center gap-3 text-sm text-primary-foreground/40">
                 <Phone className="h-4 w-4 text-secondary" />
-                +234 (0) 800 MEDINEX
+                08057979028, 07037592405
               </div>
             </div>
           </div>
