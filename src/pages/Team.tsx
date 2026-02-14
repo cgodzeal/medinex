@@ -4,6 +4,8 @@ import teamGodszeal from '@/assets/team-godszeal.jpg';
 import teamMachill from '@/assets/team-machill.jpg';
 import teamKeston from '@/assets/team-keston.jpg';
 import teamChioma from '@/assets/team-chioma.jpg';
+import teamBryan from '@/assets/team-bryan.jpg';
+import teamDelvin from '@/assets/team-delvin.jpg';
 
 const Team = () => {
   const founders = [
@@ -22,8 +24,14 @@ const Team = () => {
     {
       name: "Bryan Ugbosu",
       role: "CTO",
-      image: null,
+      image: teamBryan,
       bio: "With years of experience building products.",
+    },
+    {
+      name: "Machill Nwoko",
+      role: "CMO & Team Lead Customer Support",
+      image: teamMachill,
+      bio: "Experienced in marketing and customer relationship.",
     },
     {
       name: "Chioma Ekwulugo",
@@ -34,14 +42,8 @@ const Team = () => {
     {
       name: "Cloud",
       role: "Data Protection Management",
-      image: null,
+      image: teamDelvin,
       bio: "With years in data management and product development.",
-    },
-    {
-      name: "Machill Nwoko",
-      role: "CMO & Team Lead Customer Support",
-      image: teamMachill,
-      bio: "Experienced in marketing and customer relationship.",
     },
   ];
 
