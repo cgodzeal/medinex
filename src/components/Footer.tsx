@@ -39,9 +39,10 @@ const Footer = () => {
           <div className="md:col-span-3">
             <h4 className="font-display font-semibold text-sm tracking-wide uppercase text-primary-foreground/30 mb-5">Company</h4>
             <ul className="space-y-3">
-              {[
+               {[
                 { to: '/', label: 'Home' },
                 { to: '/about', label: 'About' },
+                { to: '/team', label: 'Team' },
                 { to: '/features', label: 'Features' },
                 { to: '/contact', label: 'Contact' },
               ].map((link) => (

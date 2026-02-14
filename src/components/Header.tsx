@@ -21,6 +21,7 @@ const Header = () => {
             {[
               { to: '/', label: 'Home' },
               { to: '/about', label: 'About' },
+              { to: '/team', label: 'Team' },
               { to: '/features', label: 'Features' },
               { to: '/contact', label: 'Contact' },
             ].map((item) => (
@@ -56,9 +57,10 @@ const Header = () => {
 
         {isMenuOpen && (
           <div className="lg:hidden py-4 space-y-1 border-t border-border animate-fade-in">
-            {[
+             {[
               { to: '/', label: 'Home' },
               { to: '/about', label: 'About' },
+              { to: '/team', label: 'Team' },
               { to: '/features', label: 'Features' },
               { to: '/contact', label: 'Contact' },
             ].map((item) => (
