@@ -2,13 +2,6 @@ import { ArrowRight } from 'lucide-react';
 import dashboardImg from '@/assets/dashboard-screenshot.jpg';
 
 const Hero = () => {
-  const stats = [
-    { value: '200+', label: 'Healthcare Facilities' },
-    { value: '50K+', label: 'Patient Records' },
-    { value: '99.9%', label: 'Uptime SLA' },
-    { value: '36', label: 'Nigerian States' },
-  ];
-
   return (
     <section className="relative overflow-hidden">
       {/* Background */}
@@ -24,20 +17,19 @@ const Hero = () => {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
             </span>
-            <span className="text-primary-foreground/80">Now onboarding healthcare facilities</span>
+            <span className="text-primary-foreground/80">Secure Digital Health Infrastructure</span>
           </div>
 
           <h1 className="font-display text-4xl sm:text-5xl md:text-7xl font-bold text-primary-foreground leading-[1.1] tracking-tight">
-            The future of
+            Your Health,
             <br />
-            healthcare records
+            One Secure Record,
             <br />
-            <span className="text-secondary">in Nigeria.</span>
+            <span className="text-secondary">Everywhere.</span>
           </h1>
 
           <p className="mt-6 sm:mt-8 text-lg sm:text-xl text-primary-foreground/60 max-w-2xl leading-relaxed">
-            One platform connecting hospitals, clinics, pharmacies, and laboratories.
-            Giving patients complete ownership of their medical history.
+            A next-generation digital health platform connecting healthcare providers, laboratories, pharmacies, and patients through a secure, unified system for medical records, appointments, and communication.
           </p>
 
           <div className="mt-10 sm:mt-12 flex flex-col sm:flex-row gap-4">
@@ -47,7 +39,7 @@ const Hero = () => {
               rel="noopener noreferrer"
               className="group inline-flex items-center justify-center gap-2 bg-secondary text-secondary-foreground px-8 py-4 rounded-xl hover:opacity-90 transition-all font-semibold text-lg shadow-lg shadow-secondary/20"
             >
-              Register Now
+              Get Started
               <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
             </a>
             <a
@@ -67,16 +59,6 @@ const Hero = () => {
             className="w-full h-auto"
             loading="eager"
           />
-        </div>
-
-        {/* Stats bar */}
-        <div className="mt-16 sm:mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-primary-foreground/10 pt-10">
-          {stats.map((stat, i) => (
-            <div key={i} className="animate-fade-in" style={{ animationDelay: `${i * 0.1}s` }}>
-              <div className="font-display text-3xl sm:text-4xl font-bold text-secondary">{stat.value}</div>
-              <div className="mt-1 text-sm text-primary-foreground/50">{stat.label}</div>
-            </div>
-          ))}
         </div>
       </div>
     </section>
