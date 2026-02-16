@@ -158,7 +158,7 @@ const Features = () => {
               <span className="text-secondary">Modern Healthcare.</span>
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-primary-foreground/60 max-w-xl leading-relaxed">
-              Built for the realities of Nigerian healthcare — streamlining workflows, enhancing care delivery, and empowering providers with real-time clinical information.
+              Built for the realities of Nigerian healthcare: streamlining workflows, enhancing care delivery, and empowering providers with real-time clinical information.
             </p>
           </div>
 
@@ -177,7 +177,7 @@ const Features = () => {
               Healthcare data shouldn't be scattered
             </h2>
             <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-              Healthcare data is often scattered, paper-based, and hard to access. This leads to delays, repeated tests, and poor coordination between providers. Medinex brings everything into one secure digital system, making patient information easy to access for authorized providers — delivering faster, safer, and better care.
+              Healthcare data is often scattered, paper-based, and hard to access. This leads to delays, repeated tests, and poor coordination between providers. Medinex brings everything into one secure digital system, making patient information easy to access for authorized providers, delivering faster, safer, and better care.
             </p>
           </div>
         </div>
@@ -279,7 +279,7 @@ const Features = () => {
               A Complete, Secure Hospital Management Solution
             </h2>
             <p className="mt-4 text-lg text-primary-foreground/60">
-              Medinex empowers healthcare centres to run efficiently, manage resources effectively, and focus on patient outcomes — all on a secure, unified platform.
+              Medinex empowers healthcare centres to run efficiently, manage resources effectively, and focus on patient outcomes, all on a secure, unified platform.
             </p>
           </div>
 
@@ -339,7 +339,7 @@ const Features = () => {
           </div>
 
           <p className="mt-10 text-center text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
-            With Medinex, hospitals and healthcare centres can operate efficiently knowing that patient and operational data is completely secure — building trust with patients, staff, and partners.
+            With Medinex, hospitals and healthcare centres can operate efficiently knowing that patient and operational data is completely secure, building trust with patients, staff, and partners.
           </p>
         </div>
       </section>
