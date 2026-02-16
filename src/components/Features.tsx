@@ -12,7 +12,7 @@ const Features = () => {
     {
       icon: FileText,
       title: "Unified Secure Electronic Health Records",
-      description: "A central, secure repository that consolidates patient histories from all departments — enabling faster, safer, and more informed care.",
+      description: "A central, secure repository that consolidates patient histories from all departments, enabling faster, safer, and more informed care.",
       image: patientImg,
     },
     {
@@ -245,7 +245,7 @@ const Features = () => {
               Built for Healthcare Providers and Health Systems
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              Medinex is more than an app — it's a secure healthcare ecosystem that promotes better clinical decision-making, reduces redundancies, and drives improved health outcomes.
+              Medinex is more than an app. It's a secure healthcare ecosystem that promotes better clinical decision-making, reduces redundancies, and drives improved health outcomes.
             </p>
           </div>
 

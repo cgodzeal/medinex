@@ -27,7 +27,7 @@ const About = () => {
             </h1>
             <p className="text-xl text-muted-foreground max-w-2xl leading-relaxed">
               Revolutionizing Nigeria's healthcare system through unified patient records 
-              and seamless medical communication — one facility at a time.
+              and seamless medical communication, one facility at a time.
             </p>
           </div>
         </div>
@@ -58,7 +58,7 @@ const About = () => {
                 </div>
                 <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">Our Vision</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  To become Nigeria's leading digital health infrastructure — connecting every clinic, hospital, and lab through a seamless patient information system that drives smarter healthcare decisions, nationwide health equity, and life-saving outcomes.
+                  To become Nigeria's leading digital health infrastructure, connecting every clinic, hospital, and lab through a seamless patient information system that drives smarter healthcare decisions, nationwide health equity, and life-saving outcomes.
                 </p>
               </div>
             </div>

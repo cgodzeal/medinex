@@ -60,7 +60,7 @@ const MobileAppShowcase = () => {
               Healthcare at your fingertips
             </h2>
             <p className="text-muted-foreground text-lg mb-10 max-w-lg">
-              The Medinex mobile app puts your entire healthcare journey in your pocket — records, appointments, and provider communication.
+              The Medinex mobile app puts your entire healthcare journey in your pocket: records, appointments, and provider communication.
             </p>
 
             <div className="space-y-8">
