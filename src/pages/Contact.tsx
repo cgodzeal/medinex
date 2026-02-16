@@ -137,8 +137,8 @@ const Contact = () => {
               <p>13 Tunji Bello Street Awoyaya,<br />Off Lekki-Epe Expressway, Lagos</p>
             </ContactInfoCard>
             <ContactInfoCard icon={Clock} color="bg-secondary/10" title="Hours">
-              <p>Mon – Fri: 8AM – 6PM</p>
-              <p>Saturday: 9AM – 2PM</p>
+              <p>Mon to Fri: 8 AM - 6 PM</p>
+              <p>Saturday: 9 AM - 2 PM</p>
             </ContactInfoCard>
           </div>
         </div>
