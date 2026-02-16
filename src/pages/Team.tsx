@@ -13,37 +13,37 @@ const Team = () => {
       name: "Keston Agboro",
       role: "CEO",
       image: teamKeston,
-      bio: "With years of experience in business management and building start ups.",
+      bio: "Experienced in business management and startup development, with a proven track record of building and scaling successful ventures.",
     },
     {
       name: "Otu Godszeal",
       role: "COO",
       image: teamGodszeal,
-      bio: "With years of experience in product management and leading teams.",
+      bio: "Brings extensive experience in product management and team leadership, driving successful product development and high-performing teams.",
     },
     {
       name: "Bryan Ugbosu",
       role: "CTO",
       image: teamBryan,
-      bio: "With years of experience building products.",
+      bio: "Extensive experience in developing and launching products that achieve market impact and business growth.",
     },
     {
       name: "Machill Nwoko",
       role: "CMO & Team Lead Customer Support",
       image: teamMachill,
-      bio: "Experienced in marketing and customer relationship.",
+      bio: "Proven expertise in marketing and customer relationship management, delivering measurable business growth and strengthened client loyalty.",
     },
     {
       name: "Chioma Ekwulugo",
       role: "Team Lead Product Design and User Experience",
       image: teamChioma,
-      bio: "With hands on desk experience in turning ideas into designs.",
+      bio: "Practical experience in translating ideas into impactful designs that enhance user experience and create measurable business outcomes.",
     },
     {
       name: "Delvin Keston",
       role: "Data Protection Management",
       image: teamDelvin,
-      bio: "With years in data management and product development.",
+      bio: "Experience in data management and product development with a strong focus on data security, ensuring safe, reliable, and compliant solutions.",
     },
   ];
 
