@@ -15,6 +15,7 @@ const DownloadApps = () => {
           <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
             Open the app in your browser, then tap <strong>"Add to Home Screen"</strong> to install it like a native app. No app store needed.
           </p>
+          <p className="mt-3 text-secondary font-semibold text-sm tracking-wide">No fees for onboarding</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-4xl mx-auto">
