@@ -36,7 +36,7 @@ const MobileAppShowcase = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 sm:gap-16 items-center">
           {/* Mobile App Screenshots Grid */}
           <div className="relative flex justify-center">
-            <div className="grid grid-cols-2 gap-4 w-full max-w-md">
+            <div className="grid grid-cols-2 gap-3 w-full max-w-sm">
               {mobileScreens.map((screen, i) => (
                 <div key={i} className="relative group">
                   <div className="rounded-2xl overflow-hidden shadow-xl shadow-primary/10 border-4 border-primary/80 transition-transform duration-300 group-hover:-translate-y-1">
