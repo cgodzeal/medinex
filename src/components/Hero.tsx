@@ -52,7 +52,7 @@ const Hero = () => {
         </div>
 
         {/* Product Screenshot */}
-        <div className="mt-16 sm:mt-20 rounded-2xl overflow-hidden border border-primary-foreground/10 shadow-2xl shadow-black/30">
+        <div className="mt-16 sm:mt-20 rounded-2xl overflow-hidden border border-primary-foreground/10 shadow-2xl shadow-black/30 max-w-4xl mx-auto">
           <img
             src={dashboardImg}
             alt="Medinex hospital dashboard showing patient records, staff management, and hospital information"
