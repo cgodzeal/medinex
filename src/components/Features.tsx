@@ -162,7 +162,7 @@ const Features = () => {
             </p>
           </div>
 
-          <div className="mt-14 sm:mt-20 rounded-2xl overflow-hidden border border-primary-foreground/10 shadow-2xl shadow-black/40">
+          <div className="mt-14 sm:mt-20 rounded-2xl overflow-hidden border border-primary-foreground/10 shadow-2xl shadow-black/40 max-w-4xl mx-auto">
             <img src={dashboardImg} alt="Medinex Dashboard" className="w-full h-auto" />
           </div>
         </div>
@@ -216,7 +216,7 @@ const Features = () => {
                     </p>
                   </div>
 
-                  <div className="flex-1 w-full">
+                  <div className="flex-1 w-full max-w-lg">
                     <div className="relative group">
                       <div className="absolute -inset-1 bg-gradient-to-br from-secondary/20 to-accent/10 rounded-2xl blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                       <div className="relative rounded-2xl overflow-hidden border border-primary-foreground/10 shadow-xl shadow-black/30">
