@@ -8,6 +8,7 @@ import Index from "./pages/Index";
 import About from "./pages/About";
 import Team from "./pages/Team";
 import Features from "./pages/Features";
+import Pricing from "./pages/Pricing";
 import Contact from "./pages/Contact";
 import Waitlist from "./pages/Waitlist";
 import TermsOfService from "./pages/TermsOfService";
@@ -27,6 +28,7 @@ const App = () => (
           <Route path="/about" element={<About />} />
           <Route path="/team" element={<Team />} />
           <Route path="/features" element={<Features />} />
+          <Route path="/pricing" element={<Pricing />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/waitlist" element={<Waitlist />} />
           <Route path="/terms" element={<TermsOfService />} />
