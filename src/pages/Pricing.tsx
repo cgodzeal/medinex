@@ -28,6 +28,7 @@ const standardFeatures = [
   'Custom Reports',
   'Management Dashboard & KPIs',
   'Audit Logs & User Activity Tracking',
+  'AI Assistant for Clinical & Administrative Tasks',
   'Priority Support',
 ];
 
