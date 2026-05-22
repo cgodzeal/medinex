@@ -1,4 +1,5 @@
 import { ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import dashboardImg from '@/assets/dashboard-screenshot.jpg';
 
 const Hero = () => {
