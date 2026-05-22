@@ -42,12 +42,12 @@ const Hero = () => {
               Get Started
               <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
             </a>
-            <a
-              href="#features"
+            <Link
+              to="/book-demo"
               className="inline-flex items-center justify-center gap-2 border border-primary-foreground/20 text-primary-foreground px-8 py-4 rounded-xl hover:bg-primary-foreground/5 transition-all font-semibold text-lg"
             >
-              See How It Works
-            </a>
+              Book a Demo
+            </Link>
           </div>
         </div>
 
