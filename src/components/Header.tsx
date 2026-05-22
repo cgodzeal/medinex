@@ -23,6 +23,7 @@ const Header = () => {
               { to: '/about', label: 'About' },
               { to: '/team', label: 'Team' },
               { to: '/features', label: 'Features' },
+              { to: '/pricing', label: 'Pricing' },
               { to: '/contact', label: 'Contact' },
             ].map((item) => (
               <Link
@@ -62,6 +63,7 @@ const Header = () => {
               { to: '/about', label: 'About' },
               { to: '/team', label: 'Team' },
               { to: '/features', label: 'Features' },
+              { to: '/pricing', label: 'Pricing' },
               { to: '/contact', label: 'Contact' },
             ].map((item) => (
               <Link
