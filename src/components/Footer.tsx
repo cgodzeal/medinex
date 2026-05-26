@@ -75,7 +75,7 @@ const Footer = () => {
 
         <div className="border-t border-primary-foreground/10 mt-14 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-primary-foreground/30">
-            © 2025 Medinex. All rights reserved.
+            © 2026 Medinex. All rights reserved.
           </p>
           <p className="text-sm text-primary-foreground/30">
             Made with ❤️ for Nigeria's healthcare future

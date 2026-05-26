@@ -183,92 +183,6 @@ const Features = () => {
         </div>
       </section>
 
-      {/* What Medinex Offers for Hospitals */}
-      <section className="bg-primary">
-        <div className="container-responsive py-20 sm:py-28">
-          <div className="max-w-2xl mb-16 sm:mb-20">
-            <span className="text-secondary font-semibold text-sm tracking-wide uppercase">For Hospitals</span>
-            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-primary-foreground mt-3 leading-tight">
-              What Medinex Offers
-              <br className="hidden sm:block" />
-              Your Facility.
-            </h2>
-          </div>
-
-          <div className="space-y-24 sm:space-y-32">
-            {hospitalOfferings.map((mod, i) => {
-              const isReversed = i % 2 === 1;
-              return (
-                <div
-                  key={i}
-                  className={`flex flex-col ${isReversed ? 'lg:flex-row-reverse' : 'lg:flex-row'} gap-10 lg:gap-16 items-center`}
-                >
-                  <div className="flex-1 max-w-lg">
-                    <div className="inline-flex items-center gap-2 bg-secondary/10 px-3 py-1.5 rounded-lg mb-5">
-                      <mod.icon className="h-4 w-4 text-secondary" />
-                      <span className="text-secondary text-sm font-medium">{mod.title}</span>
-                    </div>
-                    <h3 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold text-primary-foreground leading-tight">
-                      {mod.title}
-                    </h3>
-                    <p className="mt-5 text-primary-foreground/60 text-lg leading-relaxed">
-                      {mod.description}
-                    </p>
-                  </div>
-
-                  <div className="flex-1 w-full max-w-lg">
-                    <div className="relative group">
-                      <div className="absolute -inset-1 bg-gradient-to-br from-secondary/20 to-accent/10 rounded-2xl blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                      <div className="relative rounded-2xl overflow-hidden border border-primary-foreground/10 shadow-xl shadow-black/30">
-                        <img
-                          src={mod.image}
-                          alt={mod.title}
-                          className="w-full h-auto"
-                          loading="lazy"
-                        />
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* Healthcare Ecosystem */}
-      <section className="py-20 sm:py-28 bg-background">
-        <div className="container-responsive">
-          <div className="max-w-2xl mb-14">
-            <span className="text-secondary font-semibold text-sm tracking-wide uppercase">Ecosystem</span>
-            <h2 className="font-display text-3xl sm:text-4xl font-bold text-foreground mt-3 leading-tight">
-              Built for Healthcare Providers and Health Systems
-            </h2>
-            <p className="mt-4 text-lg text-muted-foreground">
-              Medinex is more than an app. It's a secure healthcare ecosystem that promotes better clinical decision-making, reduces redundancies, and drives improved health outcomes.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-            {ecosystem.map((item, i) => (
-              <div
-                key={i}
-                className="group relative bg-card border border-border rounded-2xl p-7 hover:border-secondary/40 transition-all duration-300"
-              >
-                <div className="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center mb-5">
-                  <item.icon className="h-6 w-6 text-secondary" />
-                </div>
-                <h3 className="font-display text-lg font-semibold text-foreground mb-2">
-                  {item.label}
-                </h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">
-                  {item.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Why Healthcare Centres Adopt Medinex */}
       <section className="bg-primary py-20 sm:py-28">
@@ -344,32 +258,6 @@ const Features = () => {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="bg-background pb-20 sm:pb-28">
-        <div className="container-responsive">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-secondary to-secondary/80 p-10 sm:p-16">
-            <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-accent/15 rounded-full blur-[80px]" />
-            <div className="absolute bottom-0 left-0 w-[200px] h-[200px] bg-primary/20 rounded-full blur-[60px]" />
-            <div className="relative z-10 text-center max-w-2xl mx-auto">
-              <h3 className="font-display text-2xl sm:text-4xl font-bold text-secondary-foreground mb-4">
-                Ready to Transform Your Facility?
-              </h3>
-              <p className="text-lg text-secondary-foreground/70 mb-8">
-                Sign up today and join the movement for secure, connected healthcare.
-              </p>
-              <a
-                  href="https://hospitalrecords.lovable.app/auth"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-xl hover:opacity-90 transition-all font-semibold text-lg"
-                >
-                  Get Started
-                  <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
-                </a>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };
