@@ -1,4 +1,4 @@
-import { ArrowUpRight, Sparkles, Shield, Activity } from 'lucide-react';
+import { ArrowUpRight, Shield, Activity } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import dashboardImg from '@/assets/dashboard-screenshot.jpg';
 
@@ -23,7 +23,6 @@ const Hero = () => {
         <div className="grid grid-cols-12 gap-6 sm:gap-10 mt-12 sm:mt-16">
           <div className="col-span-12 lg:col-span-8">
             <span className="inline-flex items-center gap-2 text-sm font-medium text-secondary">
-              <Sparkles className="h-4 w-4" />
               Healthtech, reimagined for Africa
             </span>
             <h1 className="font-display mt-6 text-[clamp(2.5rem,8vw,6.5rem)] font-bold leading-[0.95] tracking-[-0.03em] text-foreground">
