@@ -16,18 +16,8 @@ const Hero = () => {
       </div>
 
       <div className="relative container-responsive pt-12 sm:pt-16 pb-20 sm:pb-28">
-        {/* Top meta strip */}
-        <div className="flex flex-wrap items-center justify-between gap-4 text-xs uppercase tracking-[0.18em] text-muted-foreground border-b border-border pb-5">
-          <span className="flex items-center gap-2">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-secondary opacity-60" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-secondary" />
-            </span>
-            Live • Nigeria
-          </span>
-          <span className="hidden sm:inline">Issue 01 — The Connected Care Edition</span>
-          <span className="font-mono">MDX/2026</span>
-        </div>
+
+
 
         {/* Editorial headline */}
         <div className="grid grid-cols-12 gap-6 sm:gap-10 mt-12 sm:mt-16">
@@ -53,11 +43,6 @@ const Hero = () => {
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed border-l-2 border-secondary pl-5">
               Medinex unites hospitals, pharmacies, laboratories, specialty clinics and patients on one secure, intelligent record—built for the rhythm of real African healthcare.
             </p>
-            <div className="grid grid-cols-3 gap-4">
-              <Stat value="100%" label="Patient-owned" />
-              <Stat value="NDPA" label="Compliant" />
-              <Stat value="24/7" label="Uptime" />
-            </div>
           </div>
         </div>
 
@@ -136,11 +121,5 @@ const Hero = () => {
   );
 };
 
-const Stat = ({ value, label }: { value: string; label: string }) => (
-  <div>
-    <div className="font-display text-xl sm:text-2xl font-bold text-foreground">{value}</div>
-    <div className="text-[10px] sm:text-xs uppercase tracking-wider text-muted-foreground mt-1">{label}</div>
-  </div>
-);
 
 export default Hero;
