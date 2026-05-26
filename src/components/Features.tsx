@@ -344,32 +344,6 @@ const Features = () => {
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="bg-background pb-20 sm:pb-28">
-        <div className="container-responsive">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-secondary to-secondary/80 p-10 sm:p-16">
-            <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-accent/15 rounded-full blur-[80px]" />
-            <div className="absolute bottom-0 left-0 w-[200px] h-[200px] bg-primary/20 rounded-full blur-[60px]" />
-            <div className="relative z-10 text-center max-w-2xl mx-auto">
-              <h3 className="font-display text-2xl sm:text-4xl font-bold text-secondary-foreground mb-4">
-                Ready to Transform Your Facility?
-              </h3>
-              <p className="text-lg text-secondary-foreground/70 mb-8">
-                Sign up today and join the movement for secure, connected healthcare.
-              </p>
-              <a
-                  href="https://hospitalrecords.lovable.app/auth"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-xl hover:opacity-90 transition-all font-semibold text-lg"
-                >
-                  Get Started
-                  <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
-                </a>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 };
