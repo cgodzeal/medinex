@@ -1,133 +1,129 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { Heart, Users, Target, Globe, Shield, Sparkles, ArrowRight } from 'lucide-react';
+import { PageHero, SectionHeading } from '@/components/ui/page-shell';
+import { Heart, Users, Target, Globe, Shield, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const About = () => {
+  const values = [
+    { icon: Heart, title: 'Patient Centered', desc: 'Every decision improves outcomes and the lived experience of care.' },
+    { icon: Shield, title: 'Security First', desc: 'NDPA 2023 compliance and bank-grade encryption are non negotiable.' },
+    { icon: Users, title: 'Collaboration', desc: 'We connect providers so care is coordinated, not fragmented.' },
+  ];
+
   return (
     <div className="min-h-screen bg-background">
       <Header />
-      
-      {/* Hero - Split diagonal layout */}
-      <section className="relative overflow-hidden py-20 md:py-32">
-        <div className="absolute inset-0 bg-gradient-to-br from-secondary/5 via-transparent to-accent/5" />
-        <div className="absolute top-20 right-0 w-[500px] h-[500px] bg-secondary/8 rounded-full blur-[150px]" />
-        <div className="absolute bottom-0 left-0 w-[300px] h-[300px] bg-accent/5 rounded-full blur-[100px]" />
-        
-        <div className="container-responsive relative z-10">
-          <div className="max-w-4xl">
-            <span className="inline-flex items-center gap-2 bg-secondary/10 text-secondary px-4 py-1.5 rounded-full text-sm font-medium mb-8">
-              <Sparkles className="h-3.5 w-3.5" />
-              Our Story
-            </span>
-            <h1 className="font-display text-5xl sm:text-6xl md:text-7xl font-bold text-foreground leading-[1.05] tracking-tight mb-8">
-              Reimagining Healthcare
-              <br />
-              <span className="text-secondary">for Nigeria.</span>
-            </h1>
-            <p className="text-xl text-muted-foreground max-w-2xl leading-relaxed">
-              Revolutionizing Nigeria's healthcare system through unified patient records 
-              and seamless medical communication, one facility at a time.
-            </p>
+
+      <PageHero
+        index="01"
+        eyebrow="About Medinex"
+        title={
+          <>
+            Reimagining healthcare<br />
+            <span className="text-secondary">for Nigeria.</span>
+          </>
+        }
+        description="A unified digital health infrastructure for clinics, hospitals, laboratories and pharmacies across the country."
+        meta={[
+          { label: 'Headquarters', value: 'Lagos, Nigeria' },
+          { label: 'Founded', value: '2024' },
+          { label: 'Compliance', value: 'NDPA 2023' },
+        ]}
+      />
+
+      {/* Mission / Vision — split editorial */}
+      <section className="py-20 sm:py-28">
+        <div className="container-responsive">
+          <div className="grid grid-cols-12 gap-6">
+            <div className="col-span-12 lg:col-span-6">
+              <div className="h-full rounded-3xl border border-border bg-card p-10 sm:p-12 relative overflow-hidden">
+                <div className="absolute top-0 right-0 h-40 w-40 bg-secondary/8 rounded-full blur-3xl" />
+                <div className="relative">
+                  <div className="flex items-center justify-between mb-8">
+                    <span className="font-mono text-[10px] tracking-[0.25em] uppercase text-secondary">02 / Mission</span>
+                    <Target className="h-5 w-5 text-secondary" />
+                  </div>
+                  <h2 className="font-display text-3xl sm:text-4xl font-semibold text-foreground leading-tight mb-6">
+                    Empower providers and patients with unified medical records.
+                  </h2>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Secure, accessible records that improve diagnosis, treatment, and continuity of care for every Nigerian.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="col-span-12 lg:col-span-6 lg:mt-16">
+              <div className="h-full rounded-3xl bg-primary text-primary-foreground p-10 sm:p-12 relative overflow-hidden">
+                <div className="absolute -bottom-20 -right-10 h-60 w-60 bg-secondary/20 rounded-full blur-3xl" />
+                <div className="relative">
+                  <div className="flex items-center justify-between mb-8">
+                    <span className="font-mono text-[10px] tracking-[0.25em] uppercase text-secondary">03 / Vision</span>
+                    <Globe className="h-5 w-5 text-secondary" />
+                  </div>
+                  <h2 className="font-display text-3xl sm:text-4xl font-semibold leading-tight mb-6">
+                    Nigeria's leading digital health infrastructure.
+                  </h2>
+                  <p className="text-primary-foreground/65 leading-relaxed">
+                    Every clinic, hospital and lab connected through one seamless patient information system that drives smarter, life saving decisions.
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Mission & Vision - Overlapping cards */}
-      <section className="py-16 md:py-24">
+      {/* Values */}
+      <section className="py-20 sm:py-28 bg-muted/40 border-y border-border">
         <div className="container-responsive">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            <div className="relative group">
-              <div className="absolute -inset-1 bg-gradient-to-br from-secondary/20 to-accent/10 rounded-3xl blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="relative bg-card border border-border rounded-3xl p-10 md:p-14 h-full">
-                <div className="w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center mb-8">
-                  <Target className="h-7 w-7 text-secondary" />
-                </div>
-                <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">Our Mission</h2>
-                <p className="text-lg text-muted-foreground leading-relaxed">
-                  To empower healthcare providers and patients across Nigeria with secure, accessible, and unified medical records that improve diagnosis, treatment, and continuity of care through innovative digital health solutions.
-                </p>
-              </div>
-            </div>
-            
-            <div className="relative group lg:mt-12">
-              <div className="absolute -inset-1 bg-gradient-to-br from-accent/20 to-secondary/10 rounded-3xl blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="relative bg-card border border-border rounded-3xl p-10 md:p-14 h-full">
-                <div className="w-14 h-14 rounded-2xl bg-accent/10 flex items-center justify-center mb-8">
-                  <Globe className="h-7 w-7 text-accent" />
-                </div>
-                <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-6">Our Vision</h2>
-                <p className="text-lg text-muted-foreground leading-relaxed">
-                  To become Nigeria's leading digital health infrastructure, connecting every clinic, hospital, and lab through a seamless patient information system that drives smarter healthcare decisions, nationwide health equity, and life-saving outcomes.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+          <SectionHeading
+            index="04"
+            eyebrow="What drives us"
+            title={<>Three principles. <span className="text-secondary">Zero compromise.</span></>}
+            description="The standards we hold ourselves to as we build the connective tissue of Nigerian healthcare."
+          />
 
-      {/* Values - Horizontal scrolling feel */}
-      <section className="py-16 md:py-24 bg-primary">
-        <div className="container-responsive">
-          <div className="text-center mb-16">
-            <span className="text-secondary font-semibold text-sm tracking-wide uppercase">What Drives Us</span>
-            <h2 className="font-display text-3xl md:text-4xl font-bold text-primary-foreground mt-3">Our Core Values</h2>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="relative bg-primary-foreground/5 border border-primary-foreground/10 rounded-3xl p-10 text-center hover:border-secondary/40 transition-all duration-300">
-              <div className="w-16 h-16 rounded-full bg-secondary/15 flex items-center justify-center mx-auto mb-6">
-                <Heart className="h-8 w-8 text-secondary" />
+          <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-px bg-border rounded-3xl overflow-hidden">
+            {values.map((v, i) => (
+              <div key={v.title} className="bg-background p-10 group hover:bg-card transition-colors">
+                <div className="flex items-start justify-between mb-8">
+                  <span className="font-mono text-xs tracking-widest text-secondary">0{i + 1}</span>
+                  <v.icon className="h-6 w-6 text-secondary" />
+                </div>
+                <h3 className="font-display text-xl font-semibold text-foreground mb-3">{v.title}</h3>
+                <p className="text-muted-foreground text-sm leading-relaxed">{v.desc}</p>
               </div>
-              <h3 className="font-display text-xl font-semibold text-primary-foreground mb-4">Patient-Centered</h3>
-              <p className="text-primary-foreground/60 leading-relaxed">
-                Every decision we make is focused on improving patient outcomes and healthcare experiences.
-              </p>
-            </div>
-            
-            <div className="relative bg-primary-foreground/5 border border-primary-foreground/10 rounded-3xl p-10 text-center hover:border-secondary/40 transition-all duration-300 md:-mt-6">
-              <div className="w-16 h-16 rounded-full bg-secondary/15 flex items-center justify-center mx-auto mb-6">
-                <Shield className="h-8 w-8 text-secondary" />
-              </div>
-              <h3 className="font-display text-xl font-semibold text-primary-foreground mb-4">Security First</h3>
-              <p className="text-primary-foreground/60 leading-relaxed">
-                We implement the highest standards of data security and privacy protection for every record.
-              </p>
-            </div>
-            
-            <div className="relative bg-primary-foreground/5 border border-primary-foreground/10 rounded-3xl p-10 text-center hover:border-secondary/40 transition-all duration-300">
-              <div className="w-16 h-16 rounded-full bg-secondary/15 flex items-center justify-center mx-auto mb-6">
-                <Users className="h-8 w-8 text-secondary" />
-              </div>
-              <h3 className="font-display text-xl font-semibold text-primary-foreground mb-4">Collaboration</h3>
-              <p className="text-primary-foreground/60 leading-relaxed">
-                We believe in bringing healthcare providers together for better, coordinated patient care.
-              </p>
-            </div>
+            ))}
           </div>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="py-20 md:py-28">
+      <section className="py-20 sm:py-28">
         <div className="container-responsive">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-secondary to-accent p-12 sm:p-16 text-center">
-            <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-white/10 rounded-full blur-[80px]" />
-            <div className="absolute bottom-0 left-0 w-[200px] h-[200px] bg-primary/20 rounded-full blur-[60px]" />
-            <div className="relative z-10 max-w-2xl mx-auto">
-              <h3 className="font-display text-3xl sm:text-4xl font-bold text-secondary-foreground mb-4">
-                Join Us in Transforming Healthcare
-              </h3>
-              <p className="text-lg text-secondary-foreground/80 mb-8">
-                Be part of the movement for secure, connected healthcare across Nigeria.
-              </p>
-              <Link
-                to="/contact"
-                className="group inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-xl hover:opacity-90 transition-all font-semibold text-lg"
-              >
-                Get in Touch
-                <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
-              </Link>
+          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-secondary via-secondary to-accent p-12 sm:p-16">
+            <div className="absolute top-0 right-0 h-72 w-72 bg-white/10 rounded-full blur-3xl" />
+            <div className="absolute bottom-0 left-0 h-52 w-52 bg-primary/30 rounded-full blur-3xl" />
+            <div className="relative grid grid-cols-12 gap-6 items-end">
+              <div className="col-span-12 lg:col-span-8">
+                <p className="font-mono text-[11px] tracking-[0.3em] uppercase text-secondary-foreground/70 mb-4">
+                  05 / Join us
+                </p>
+                <h3 className="font-display text-3xl sm:text-5xl font-semibold text-secondary-foreground leading-[1.05]">
+                  Help build the standard for connected healthcare in Nigeria.
+                </h3>
+              </div>
+              <div className="col-span-12 lg:col-span-4 flex lg:justify-end">
+                <Link
+                  to="/contact"
+                  className="group inline-flex items-center gap-3 rounded-full bg-primary text-primary-foreground px-7 py-4 font-semibold hover:opacity-90 transition"
+                >
+                  Get in touch
+                  <ArrowUpRight className="h-4 w-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition" />
+                </Link>
+              </div>
             </div>
           </div>
         </div>
