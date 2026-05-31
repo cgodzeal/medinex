@@ -139,30 +139,51 @@ const Features = () => {
   return (
     <div>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-primary pt-28 pb-20 sm:pt-36 sm:pb-28">
+      <section className="relative overflow-hidden bg-primary pt-24 pb-20 sm:pt-32 sm:pb-28">
         <div className="absolute inset-0">
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[600px] bg-secondary/10 rounded-full blur-[120px]" />
-          <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-accent/8 rounded-full blur-[100px]" />
+          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[600px] bg-secondary/15 rounded-full blur-[140px]" />
+          <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-accent/10 rounded-full blur-[120px]" />
+          <div
+            className="absolute inset-0 opacity-[0.05]"
+            style={{
+              backgroundImage:
+                'linear-gradient(to right, hsl(var(--primary-foreground)) 1px, transparent 1px), linear-gradient(to bottom, hsl(var(--primary-foreground)) 1px, transparent 1px)',
+              backgroundSize: '64px 64px',
+            }}
+          />
         </div>
         <div className="container-responsive relative z-10">
-          <div className="max-w-3xl">
-            <span className="inline-flex items-center gap-2 bg-secondary/10 text-secondary px-4 py-1.5 rounded-full text-sm font-medium mb-6">
-              <span className="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse" />
-              Platform Features
-            </span>
-            <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-primary-foreground leading-[1.1] tracking-tight">
-              Secure Digital Health
-              <br />
-              Infrastructure for
-              <br />
-              <span className="text-secondary">Modern Healthcare.</span>
-            </h1>
-            <p className="mt-6 text-lg sm:text-xl text-primary-foreground/60 max-w-xl leading-relaxed">
-              Built for the realities of Nigerian healthcare: streamlining workflows, enhancing care delivery, and empowering providers with real-time clinical information.
-            </p>
+          <div className="grid grid-cols-12 gap-6 items-end">
+            <div className="col-span-12 lg:col-span-9">
+              <p className="font-mono text-[11px] tracking-[0.3em] uppercase text-secondary mb-6">
+                09 &nbsp;/&nbsp; Platform Features
+              </p>
+              <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold text-primary-foreground leading-[1.02] tracking-tight">
+                Secure digital health<br />
+                infrastructure for<br />
+                <span className="text-secondary">modern healthcare.</span>
+              </h1>
+              <p className="mt-6 text-lg sm:text-xl text-primary-foreground/60 max-w-xl leading-relaxed">
+                Built for the realities of Nigerian healthcare: streamlining workflows, enhancing care delivery and empowering providers with real time clinical information.
+              </p>
+            </div>
+            <div className="col-span-12 lg:col-span-3">
+              <ul className="lg:border-l lg:border-primary-foreground/15 lg:pl-6 space-y-3">
+                {[
+                  { l: 'Compliance', v: 'NDPA 2023' },
+                  { l: 'Encryption', v: 'End to end' },
+                  { l: 'Uptime', v: 'Mission grade' },
+                ].map((m) => (
+                  <li key={m.l}>
+                    <p className="font-mono text-[10px] tracking-[0.25em] uppercase text-primary-foreground/40">{m.l}</p>
+                    <p className="text-sm font-medium text-primary-foreground mt-0.5">{m.v}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
 
-          <div className="mt-14 sm:mt-20 rounded-2xl overflow-hidden border border-primary-foreground/10 shadow-2xl shadow-black/40 max-w-4xl mx-auto">
+          <div className="mt-14 sm:mt-20 rounded-3xl overflow-hidden border border-primary-foreground/10 shadow-2xl shadow-black/40 max-w-5xl mx-auto">
             <img src={dashboardImg} alt="Medinex Dashboard" className="w-full h-auto" />
           </div>
         </div>
