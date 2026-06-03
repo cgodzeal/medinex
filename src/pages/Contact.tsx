@@ -15,26 +15,12 @@ const Contact = () => {
     e.preventDefault();
     setIsSubmitting(true);
     try {
-      const { error } = await supabase.from('contacts').insert({
-        name: formData.name,
-        email: formData.email,
-        phone: formData.phone || null,
-        subject: formData.subject,
-        message: formData.message,
-      });
-      if (error) {
-        toast({ title: 'Error sending message', description: 'Please try again.', variant: 'destructive' });
-        return;
-      }
-      try {
-        await supabase.functions.invoke('send-contact-email', { body: formData });
-      } catch (e) {
-        console.error(e);
-      }
+      const { error } = await supabase.functions.invoke('send-contact-email', { body: formData });
+      if (error) throw error;
       toast({ title: 'Message sent', description: "We'll get back to you within 24 hours." });
       setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
     } catch {
-      toast({ title: 'Error sending message', description: 'Unexpected error.', variant: 'destructive' });
+      toast({ title: 'Error sending message', description: 'Please try again or email medinexng@gmail.com.', variant: 'destructive' });
     } finally {
       setIsSubmitting(false);
     }
