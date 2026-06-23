@@ -15,6 +15,7 @@ import BookDemo from "./pages/BookDemo";
 import TermsOfService from "./pages/TermsOfService";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import NotFound from "./pages/NotFound";
+import StaffPortal from "./pages/StaffPortal";
 
 const queryClient = new QueryClient();
 
@@ -35,6 +36,7 @@ const App = () => (
           <Route path="/book-demo" element={<BookDemo />} />
           <Route path="/terms" element={<TermsOfService />} />
           <Route path="/privacy" element={<PrivacyPolicy />} />
+          <Route path="/staff-portal" element={<StaffPortal />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
