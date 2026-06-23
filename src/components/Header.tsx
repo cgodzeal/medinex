@@ -36,7 +36,13 @@ const Header = () => {
             ))}
           </nav>
 
-          <div className="hidden lg:block">
+          <div className="hidden lg:flex items-center gap-2">
+            <Link
+              to="/staff-portal"
+              className="px-4 py-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors rounded-lg hover:bg-muted"
+            >
+              Staff Portal
+            </Link>
             <a
               href="https://hospitalrecords.lovable.app/auth"
               target="_blank"
@@ -65,6 +71,7 @@ const Header = () => {
               { to: '/features', label: 'Features' },
               { to: '/pricing', label: 'Pricing' },
               { to: '/contact', label: 'Contact' },
+              { to: '/staff-portal', label: 'Staff Portal' },
             ].map((item) => (
               <Link
                 key={item.to}
