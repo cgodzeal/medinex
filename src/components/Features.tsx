@@ -195,11 +195,29 @@ const Features = () => {
           <div className="max-w-3xl mx-auto text-center">
             <span className="text-secondary font-semibold text-sm tracking-wide uppercase">Why Medinex Matters</span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-foreground mt-3 leading-tight">
-              Healthcare data shouldn't be scattered
+              Healthcare infrastructure for everyone
             </h2>
             <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-              Healthcare data is often scattered, paper-based, and hard to access. This leads to delays, repeated tests, and poor coordination between providers. Medinex brings everything into one secure digital system, making patient information easy to access for authorized providers, delivering faster, safer, and better care.
+              Medinex is building the digital infrastructure that connects healthcare providers and patients through one secure platform. By unifying medical records, payments, and healthcare services, we enable faster clinical decisions, improve care coordination, reduce inefficiencies, and make healthcare more accessible, connected, and reliable across Nigeria and Africa.
             </p>
+            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+              <a
+                href="https://hospitalrecords.lovable.app/auth"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center bg-primary text-primary-foreground px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity"
+              >
+                Register your facility
+              </a>
+              <a
+                href="https://patientrecords.lovable.app/auth"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center border border-border text-foreground px-6 py-3 rounded-full font-semibold hover:bg-muted transition-colors"
+              >
+                Access patient records
+              </a>
+            </div>
           </div>
         </div>
       </section>
