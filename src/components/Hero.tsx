@@ -1,4 +1,4 @@
-import { ArrowUpRight, Shield, Activity } from 'lucide-react';
+import { ArrowUpRight, Shield, Activity, Layers } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import dashboardImg from '@/assets/dashboard-screenshot.jpg';
 
@@ -16,31 +16,29 @@ const Hero = () => {
       </div>
 
       <div className="relative container-responsive pt-12 sm:pt-16 pb-20 sm:pb-28">
-
-
-
         {/* Editorial headline */}
-        <div className="grid grid-cols-12 gap-6 sm:gap-10 mt-12 sm:mt-16">
+        <div className="grid grid-cols-12 gap-6 sm:gap-10 mt-8 sm:mt-12">
           <div className="col-span-12 lg:col-span-8">
-            <span className="inline-flex items-center gap-2 text-sm font-medium text-secondary">
-              Healthtech, reimagined for Africa
+            <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.25em] text-secondary">
+              <Layers className="h-3.5 w-3.5" /> The infrastructure layer for healthcare
             </span>
             <h1 className="font-display mt-6 text-[clamp(2.5rem,8vw,6.5rem)] font-bold leading-[0.95] tracking-[-0.03em] text-foreground">
-              One record.
+              Everyone is building
               <br />
-              <span className="italic font-normal text-muted-foreground">Every</span>{' '}
+              <span className="italic font-normal text-muted-foreground">healthcare products.</span>
+              <br />
+              We're building the{' '}
               <span className="relative inline-block">
-                provider.
+                infrastructure
                 <span className="absolute -bottom-1 left-0 right-0 h-2 bg-secondary/30 -z-0" />
-              </span>
-              <br />
-              <span className="text-secondary">Everywhere care happens.</span>
+              </span>{' '}
+              <span className="text-secondary">they'll depend on.</span>
             </h1>
           </div>
 
           <div className="col-span-12 lg:col-span-4 lg:pt-6 flex flex-col gap-6">
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed border-l-2 border-secondary pl-5">
-              Medinex unites hospitals, pharmacies, laboratories, specialty clinics and patients on one secure, intelligent record—built for the rhythm of real African healthcare.
+              Trusted data. Secure digital identity. Interoperability. Seamless payments. One connected ecosystem for every stakeholder in African healthcare.
             </p>
           </div>
         </div>
@@ -58,13 +56,13 @@ const Hero = () => {
                 <Shield className="h-3.5 w-3.5" /> For Facilities
               </div>
               <h2 className="font-display text-2xl sm:text-3xl font-bold leading-tight">
-                Run your facility on Medinex
+                Build your facility on the layer
               </h2>
               <p className="text-primary-foreground/60 mt-3 text-sm leading-relaxed max-w-sm">
-                Hospitals, pharmacies, labs, fertility, eye and dental clinics—register your team in minutes.
+                Hospitals, pharmacies, labs and specialty clinics—plug into secure records, identity and payments.
               </p>
               <span className="mt-6 inline-flex items-center gap-2 text-secondary font-semibold">
-                Get started <ArrowUpRight className="h-4 w-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                Register now <ArrowUpRight className="h-4 w-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </span>
             </div>
             <div className="absolute -bottom-16 -right-16 w-64 h-64 rounded-full bg-secondary/20 blur-3xl group-hover:bg-secondary/30 transition-colors" />
@@ -81,10 +79,10 @@ const Hero = () => {
                 <Activity className="h-3.5 w-3.5" /> For Patients
               </div>
               <h2 className="font-display text-2xl sm:text-3xl font-bold leading-tight text-foreground">
-                Own your health story
+                Lifelong access to your health story
               </h2>
               <p className="text-muted-foreground mt-3 text-sm leading-relaxed max-w-sm">
-                Carry your records, book appointments and message your providers—from any device.
+                Own your records forever. Connect to any provider on Medinex, from any device.
               </p>
               <span className="mt-6 inline-flex items-center gap-2 text-secondary font-semibold">
                 Get started <ArrowUpRight className="h-4 w-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
@@ -94,10 +92,13 @@ const Hero = () => {
           </a>
         </div>
 
-        {/* Secondary action */}
+        {/* Secondary actions */}
         <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
           <Link to="/book-demo" className="inline-flex items-center gap-2 text-foreground font-semibold hover:text-secondary transition-colors">
             Book a live demo <ArrowUpRight className="h-4 w-4" />
+          </Link>
+          <Link to="/staff-portal" className="inline-flex items-center gap-2 text-foreground font-semibold hover:text-secondary transition-colors">
+            Staff portal <ArrowUpRight className="h-4 w-4" />
           </Link>
           <span className="text-muted-foreground">No onboarding fees • Free facility setup</span>
         </div>
@@ -119,6 +120,5 @@ const Hero = () => {
     </section>
   );
 };
-
 
 export default Hero;
