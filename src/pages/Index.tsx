@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
+import Manifesto from '@/components/Manifesto';
 import GetStartedPaths from '@/components/GetStartedPaths';
 import Features from '@/components/Features';
 import MobileAppShowcase from '@/components/MobileAppShowcase';
@@ -10,6 +11,7 @@ const Index = () => {
     <div className="min-h-screen">
       <Header />
       <Hero />
+      <Manifesto />
       <GetStartedPaths />
       <Features />
       <MobileAppShowcase />
