@@ -1,15 +1,15 @@
-import { Hospital, Pill, FlaskConical, Baby, Eye, Stethoscope, UserRound, ArrowUpRight } from 'lucide-react';
+import { Hospital, Pill, FlaskConical, Stethoscope, Eye, Smile, UserRound, ArrowUpRight } from 'lucide-react';
 
 const FACILITY_URL = 'https://hospitalrecords.lovable.app/auth';
 const PATIENT_URL = 'https://hospitalrecords.lovable.app/patient/auth';
 
 const facilities = [
   { icon: Hospital, label: 'Hospitals', tag: '01', note: 'Multi-department care' },
-  { icon: Pill, label: 'Pharmacies', tag: '02', note: 'Dispense & verify' },
-  { icon: FlaskConical, label: 'Laboratories', tag: '03', note: 'Results in real time' },
-  { icon: Baby, label: 'Fertility Centres', tag: '04', note: 'Sensitive, secure care' },
-  { icon: Eye, label: 'Eye Clinics', tag: '05', note: 'Vision & ophthalmology' },
-  { icon: Stethoscope, label: 'Dental Clinics', tag: '06', note: 'Oral health workflows' },
+  { icon: Stethoscope, label: 'Clinics', tag: '02', note: 'Primary & specialty care' },
+  { icon: Pill, label: 'Pharmacies', tag: '03', note: 'Dispense & verify' },
+  { icon: FlaskConical, label: 'Laboratories', tag: '04', note: 'Results in real time' },
+  { icon: Smile, label: 'Dental Clinics', tag: '05', note: 'Oral health workflows' },
+  { icon: Eye, label: 'Eye Clinics', tag: '06', note: 'Vision & ophthalmology' },
 ];
 
 const GetStartedPaths = () => {
@@ -18,15 +18,16 @@ const GetStartedPaths = () => {
       <div className="container-responsive relative">
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12 sm:mb-16">
           <div className="max-w-2xl">
-            <span className="text-secondary font-mono text-xs tracking-[0.2em] uppercase">// Choose your path</span>
+            <span className="text-secondary font-mono text-xs tracking-[0.2em] uppercase">// Who we support</span>
             <h2 className="font-display text-3xl sm:text-5xl font-bold text-foreground mt-4 leading-[1.05] tracking-tight">
-              Built for every corner of the care journey.
+              One data infrastructure. Every type of facility.
             </h2>
           </div>
           <p className="text-muted-foreground max-w-sm">
-            Pick the gateway that fits you. Facility teams onboard their staff; patients own their records.
+            Hospitals, clinics, pharmacies, laboratories, dental and eye clinics all run on the same connected record. Patients own their copy.
           </p>
         </div>
+
 
         {/* Facility grid */}
         <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
