@@ -1,20 +1,20 @@
 import Header from '@/components/Header';
-import Hero from '@/components/Hero';
-import Manifesto from '@/components/Manifesto';
-import GetStartedPaths from '@/components/GetStartedPaths';
-import Features from '@/components/Features';
-import MobileAppShowcase from '@/components/MobileAppShowcase';
+import SimpleHero from '@/components/home/SimpleHero';
+import SimpleStack from '@/components/home/SimpleStack';
+import SimpleFacilities from '@/components/home/SimpleFacilities';
+import SimpleCta from '@/components/home/SimpleCta';
 import Footer from '@/components/Footer';
 
 const Index = () => {
   return (
     <div className="min-h-screen">
       <Header />
-      <Hero />
-      <Manifesto />
-      <GetStartedPaths />
-      <Features />
-      <MobileAppShowcase />
+      <main>
+        <SimpleHero />
+        <SimpleStack />
+        <SimpleFacilities />
+        <SimpleCta />
+      </main>
       <Footer />
     </div>
   );
