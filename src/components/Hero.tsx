@@ -1,9 +1,18 @@
-import { ArrowUpRight, Shield, Activity, Layers } from 'lucide-react';
+import { ArrowUpRight, Shield, Activity, Database, Hospital, Stethoscope, Pill, FlaskConical, Smile, Eye } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import dashboardImg from '@/assets/dashboard-screenshot.jpg';
 
 const FACILITY_URL = 'https://hospitalrecords.lovable.app/auth';
 const PATIENT_URL = 'https://hospitalrecords.lovable.app/patient/auth';
+
+const supported = [
+  { icon: Hospital, label: 'Hospitals' },
+  { icon: Stethoscope, label: 'Clinics' },
+  { icon: Pill, label: 'Pharmacies' },
+  { icon: FlaskConical, label: 'Laboratories' },
+  { icon: Smile, label: 'Dental clinics' },
+  { icon: Eye, label: 'Eye clinics' },
+];
 
 const Hero = () => {
   return (
@@ -20,27 +29,41 @@ const Hero = () => {
         <div className="grid grid-cols-12 gap-6 sm:gap-10 mt-8 sm:mt-12">
           <div className="col-span-12 lg:col-span-8">
             <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.25em] text-secondary">
-              <Layers className="h-3.5 w-3.5" /> The infrastructure layer for healthcare
+              <Database className="h-3.5 w-3.5" /> Healthcare data infrastructure
             </span>
             <h1 className="font-display mt-6 text-[clamp(2.5rem,8vw,6.5rem)] font-bold leading-[0.95] tracking-[-0.03em] text-foreground">
-              Everyone is building
+              The healthcare
               <br />
-              <span className="italic font-normal text-muted-foreground">healthcare products.</span>
-              <br />
-              We're building the{' '}
               <span className="relative inline-block">
-                infrastructure
+                data layer
                 <span className="absolute -bottom-1 left-0 right-0 h-2 bg-secondary/30 -z-0" />
               </span>{' '}
-              <span className="text-secondary">they'll depend on.</span>
+              <span className="italic font-normal text-muted-foreground">for Africa.</span>
+              <br />
+              <span className="text-secondary">Every facility. One record.</span>
             </h1>
           </div>
 
           <div className="col-span-12 lg:col-span-4 lg:pt-6 flex flex-col gap-6">
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed border-l-2 border-secondary pl-5">
-              Trusted data. Secure digital identity. Interoperability. Seamless payments. One connected ecosystem for every stakeholder in African healthcare.
+              Medinex powers hospitals, clinics, pharmacies, laboratories, dental and eye clinics with trusted data, secure identity, interoperability and payments—so patient information follows the patient, everywhere.
             </p>
           </div>
+        </div>
+
+        {/* Supported facility types */}
+        <div className="mt-10 sm:mt-14 border-y border-border">
+          <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 divide-y divide-border sm:divide-y-0 lg:divide-x lg:divide-border">
+            {supported.map((s, i) => (
+              <li key={s.label} className="flex items-center gap-3 py-4 lg:px-5">
+                <s.icon className="h-4 w-4 text-secondary shrink-0" />
+                <span className="text-sm font-medium text-foreground">{s.label}</span>
+                <span className="ml-auto hidden lg:block font-mono text-[10px] text-muted-foreground">
+                  0{i + 1}
+                </span>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Dual gateway CTAs */}
@@ -56,10 +79,10 @@ const Hero = () => {
                 <Shield className="h-3.5 w-3.5" /> For Facilities
               </div>
               <h2 className="font-display text-2xl sm:text-3xl font-bold leading-tight">
-                Build your facility on the layer
+                Run your facility on the data layer
               </h2>
               <p className="text-primary-foreground/60 mt-3 text-sm leading-relaxed max-w-sm">
-                Hospitals, pharmacies, labs and specialty clinics—plug into secure records, identity and payments.
+                Hospitals, clinics, pharmacies, labs, dental and eye centres—plug into secure records, identity and payments.
               </p>
               <span className="mt-6 inline-flex items-center gap-2 text-secondary font-semibold">
                 Register now <ArrowUpRight className="h-4 w-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
@@ -79,10 +102,10 @@ const Hero = () => {
                 <Activity className="h-3.5 w-3.5" /> For Patients
               </div>
               <h2 className="font-display text-2xl sm:text-3xl font-bold leading-tight text-foreground">
-                Lifelong access to your health story
+                One record across every provider
               </h2>
               <p className="text-muted-foreground mt-3 text-sm leading-relaxed max-w-sm">
-                Own your records forever. Connect to any provider on Medinex, from any device.
+                Own your records forever. Connect to any hospital, pharmacy, lab or clinic on Medinex.
               </p>
               <span className="mt-6 inline-flex items-center gap-2 text-secondary font-semibold">
                 Get started <ArrowUpRight className="h-4 w-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
