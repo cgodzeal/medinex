@@ -1,6 +1,7 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { PageHero } from '@/components/ui/page-shell';
+import Seo from "@/components/Seo";
 
 const sections = [
   { n: '01', title: 'Introduction', body: (
@@ -68,6 +69,11 @@ const sections = [
 const PrivacyPolicy = () => {
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Medinex Privacy Policy"
+        description="How Medinex collects, stores and protects health data in line with the Nigeria Data Protection Act 2023."
+        path="/privacy"
+      />
       <Header />
 
       <PageHero

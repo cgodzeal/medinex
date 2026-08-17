@@ -1,6 +1,7 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { PageHero } from '@/components/ui/page-shell';
+import Seo from "@/components/Seo";
 
 const sections = [
   { n: '01', title: 'Acceptance of Terms', body: 'By accessing or using Medinex Nigeria\'s platform, you agree to be bound by these Terms of Service and our Privacy Policy. If you do not agree, do not use our services.' },
@@ -23,6 +24,11 @@ const sections = [
 const TermsOfService = () => {
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Medinex Terms of Service"
+        description="The terms governing use of Medinex healthcare infrastructure by facilities and patients in Nigeria."
+        path="/terms"
+      />
       <Header />
 
       <PageHero
