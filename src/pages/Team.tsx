@@ -7,6 +7,7 @@ import teamKeston from '@/assets/team-keston.jpg';
 import teamChioma from '@/assets/team-chioma.jpg';
 import teamBryan from '@/assets/team-bryan.jpg';
 import teamDelvin from '@/assets/team-delvin.jpg';
+import Seo from "@/components/Seo";
 
 const Team = () => {
   const founders = [
@@ -20,6 +21,11 @@ const Team = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Medinex Founding Team"
+        description="Meet the operators, engineers and designers building Medinex healthcare infrastructure from Lagos, Nigeria."
+        path="/team"
+      />
       <Header />
 
       <PageHero

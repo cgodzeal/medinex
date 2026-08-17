@@ -5,6 +5,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { PageHero } from '@/components/ui/page-shell';
 import { Mail, Phone, MapPin, Clock, Send, ArrowUpRight } from 'lucide-react';
+import Seo from "@/components/Seo";
 
 const Contact = () => {
   const { toast } = useToast();
@@ -41,6 +42,11 @@ const Contact = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Contact Medinex"
+        description="Talk to the Medinex team about onboarding your hospital, clinic, pharmacy or laboratory in Nigeria."
+        path="/contact"
+      />
       <Header />
 
       <PageHero

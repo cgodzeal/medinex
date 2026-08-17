@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { PageHero, SectionHeading } from '@/components/ui/page-shell';
+import Seo from "@/components/Seo";
 
 const basicFeatures = [
   'Inventory Management','Staff Management','Laboratory Management','Pharmacy Management',
@@ -49,6 +50,12 @@ const plans: Plan[] = [
 const Pricing = () => {
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Medinex Pricing \u2014 Plans for Nigerian Health Facilities"
+        description="Transparent Medinex pricing for hospitals, clinics, pharmacies and labs. Basic from NGN 10,000, Standard from NGN 25,000, plus Enterprise."
+        path="/pricing"
+        jsonLd={{"@context": "https://schema.org", "@type": "Product", "name": "Medinex Healthcare Platform", "description": "Healthcare data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics in Nigeria.", "brand": {"@type": "Brand", "name": "Medinex"}, "offers": [{"@type": "Offer", "name": "Basic", "price": "10000", "priceCurrency": "NGN", "url": "https://medinex.lovable.app/pricing", "description": "Core records, appointments and billing for smaller facilities, with free setup and training.", "availability": "https://schema.org/InStock"}, {"@type": "Offer", "name": "Standard", "price": "25000", "priceCurrency": "NGN", "url": "https://medinex.lovable.app/pricing", "description": "Everything in Basic plus pharmacy, laboratory, analytics and an AI assistant for clinical and administrative tasks.", "availability": "https://schema.org/InStock"}, {"@type": "Offer", "name": "Enterprise", "priceCurrency": "NGN", "url": "https://medinex.lovable.app/pricing", "description": "Custom deployment, integrations and migration for hospital groups.", "availability": "https://schema.org/InStock"}]}}
+      />
       <Header />
 
       <PageHero

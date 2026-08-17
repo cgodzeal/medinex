@@ -5,6 +5,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { PageHero } from '@/components/ui/page-shell';
 import { CalendarCheck, Clock, Users, ShieldCheck, Send } from 'lucide-react';
+import Seo from "@/components/Seo";
 
 const BookDemo = () => {
   const { toast } = useToast();
@@ -44,6 +45,11 @@ const BookDemo = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Book a Medinex Demo"
+        description="Pick a date and time for a guided walkthrough of Medinex for your healthcare facility."
+        path="/book-demo"
+      />
       <Header />
 
       <PageHero

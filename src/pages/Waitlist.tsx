@@ -5,6 +5,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { PageHero } from '@/components/ui/page-shell';
 import { Building2, Phone, User, Sparkles, Send } from 'lucide-react';
+import Seo from "@/components/Seo";
 
 const Waitlist = () => {
   const { toast } = useToast();
@@ -54,6 +55,11 @@ const Waitlist = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Join the Medinex Facility Waitlist"
+        description="Register your hospital, clinic, pharmacy or laboratory for early access to Medinex healthcare infrastructure."
+        path="/waitlist"
+      />
       <Header />
 
       <PageHero

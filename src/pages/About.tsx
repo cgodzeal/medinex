@@ -3,6 +3,7 @@ import Footer from '@/components/Footer';
 import { PageHero, SectionHeading } from '@/components/ui/page-shell';
 import { Heart, Users, Target, Globe, Shield, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import Seo from "@/components/Seo";
 
 const About = () => {
   const values = [
@@ -13,6 +14,11 @@ const About = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="About Medinex \u2014 Building Nigeria's Health Data Layer"
+        description="Why Medinex exists: a shared, secure infrastructure layer for identity, records, interoperability and payments across Nigerian healthcare."
+        path="/about"
+      />
       <Header />
 
       <PageHero
