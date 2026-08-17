@@ -102,26 +102,26 @@ const BookDemo = () => {
               <form onSubmit={handleSubmit} className="rounded-3xl border border-border bg-card p-8 sm:p-10 space-y-5">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
-                    <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Full Name *</label>
-                    <input className={input} required name="name" value={formData.name} onChange={onChange} disabled={isSubmitting} placeholder="Your full name" />
+                    <label htmlFor="name" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Full Name *</label>
+                    <input id="name" className={input} required name="name" value={formData.name} onChange={onChange} disabled={isSubmitting} placeholder="Your full name" />
                   </div>
                   <div>
-                    <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Phone *</label>
-                    <input className={input} type="tel" required name="phone" value={formData.phone} onChange={onChange} disabled={isSubmitting} placeholder="+234 XXX XXX XXXX" />
+                    <label htmlFor="phone" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Phone *</label>
+                    <input id="phone" className={input} type="tel" required name="phone" value={formData.phone} onChange={onChange} disabled={isSubmitting} placeholder="+234 XXX XXX XXXX" />
                   </div>
                 </div>
                 <div>
-                  <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Email *</label>
-                  <input className={input} type="email" required name="email" value={formData.email} onChange={onChange} disabled={isSubmitting} placeholder="your.email@example.com" />
+                  <label htmlFor="email" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Email *</label>
+                  <input id="email" className={input} type="email" required name="email" value={formData.email} onChange={onChange} disabled={isSubmitting} placeholder="your.email@example.com" />
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
-                    <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Facility / Organization</label>
-                    <input className={input} name="facilityName" value={formData.facilityName} onChange={onChange} disabled={isSubmitting} placeholder="Hospital or clinic name" />
+                    <label htmlFor="facilityName" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Facility / Organization</label>
+                    <input id="facilityName" className={input} name="facilityName" value={formData.facilityName} onChange={onChange} disabled={isSubmitting} placeholder="Hospital or clinic name" />
                   </div>
                   <div>
-                    <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Your Role</label>
-                    <select className={input} name="role" value={formData.role} onChange={onChange} disabled={isSubmitting}>
+                    <label htmlFor="role" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Your Role</label>
+                    <select id="role" className={input} name="role" value={formData.role} onChange={onChange} disabled={isSubmitting}>
                       <option value="">Select your role</option>
                       <option>Owner / Director</option>
                       <option>Administrator</option>
@@ -135,20 +135,20 @@ const BookDemo = () => {
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
-                    <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Preferred Date *</label>
-                    <input className={input} type="date" required min={today} name="date" value={formData.date} onChange={onChange} disabled={isSubmitting} />
+                    <label htmlFor="date" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Preferred Date *</label>
+                    <input id="date" className={input} type="date" required min={today} name="date" value={formData.date} onChange={onChange} disabled={isSubmitting} />
                   </div>
                   <div>
-                    <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Preferred Time (WAT) *</label>
-                    <select className={input} required name="time" value={formData.time} onChange={onChange} disabled={isSubmitting}>
+                    <label htmlFor="time" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Preferred Time (WAT) *</label>
+                    <select id="time" className={input} required name="time" value={formData.time} onChange={onChange} disabled={isSubmitting}>
                       <option value="">Select a time</option>
                       {['09:00 AM','10:00 AM','11:00 AM','12:00 PM','01:00 PM','02:00 PM','03:00 PM','04:00 PM','05:00 PM'].map(t => <option key={t}>{t}</option>)}
                     </select>
                   </div>
                 </div>
                 <div>
-                  <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">What would you like to see?</label>
-                  <textarea className={`${input} resize-none`} rows={4} name="message" value={formData.message} onChange={onChange} disabled={isSubmitting} placeholder="Modules of interest, questions, team size..." />
+                  <label htmlFor="message" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">What would you like to see?</label>
+                  <textarea id="message" className={`${input} resize-none`} rows={4} name="message" value={formData.message} onChange={onChange} disabled={isSubmitting} placeholder="Modules of interest, questions, team size..." />
                 </div>
                 <button type="submit" disabled={isSubmitting} className="w-full inline-flex items-center justify-center gap-2 bg-secondary text-secondary-foreground px-8 py-4 rounded-xl hover:opacity-90 transition font-semibold disabled:opacity-50">
                   <Send className="h-4 w-4" />

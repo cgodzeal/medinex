@@ -99,21 +99,21 @@ const Contact = () => {
               <form onSubmit={handleSubmit} className="rounded-3xl border border-border bg-card p-8 sm:p-10 space-y-5">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
-                    <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Full Name *</label>
-                    <input className={input} required name="name" value={formData.name} onChange={onChange} disabled={isSubmitting} placeholder="Your full name" />
+                    <label htmlFor="name" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Full Name *</label>
+                    <input id="name" className={input} required name="name" value={formData.name} onChange={onChange} disabled={isSubmitting} placeholder="Your full name" />
                   </div>
                   <div>
-                    <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Phone</label>
-                    <input className={input} type="tel" name="phone" value={formData.phone} onChange={onChange} disabled={isSubmitting} placeholder="+234 XXX XXX XXXX" />
+                    <label htmlFor="phone" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Phone</label>
+                    <input id="phone" className={input} type="tel" name="phone" value={formData.phone} onChange={onChange} disabled={isSubmitting} placeholder="+234 XXX XXX XXXX" />
                   </div>
                 </div>
                 <div>
-                  <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Email *</label>
-                  <input className={input} type="email" required name="email" value={formData.email} onChange={onChange} disabled={isSubmitting} placeholder="your.email@example.com" />
+                  <label htmlFor="email" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Email *</label>
+                  <input id="email" className={input} type="email" required name="email" value={formData.email} onChange={onChange} disabled={isSubmitting} placeholder="your.email@example.com" />
                 </div>
                 <div>
-                  <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Subject *</label>
-                  <select className={input} required name="subject" value={formData.subject} onChange={onChange} disabled={isSubmitting}>
+                  <label htmlFor="subject" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Subject *</label>
+                  <select id="subject" className={input} required name="subject" value={formData.subject} onChange={onChange} disabled={isSubmitting}>
                     <option value="">Select a subject</option>
                     <option value="general">General Inquiry</option>
                     <option value="demo">Request a Demo</option>
@@ -124,8 +124,8 @@ const Contact = () => {
                   </select>
                 </div>
                 <div>
-                  <label className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Message *</label>
-                  <textarea className={`${input} resize-none`} rows={5} required name="message" value={formData.message} onChange={onChange} disabled={isSubmitting} placeholder="Tell us how we can help..." />
+                  <label htmlFor="message" className="block text-xs font-mono tracking-widest uppercase text-muted-foreground mb-2">Message *</label>
+                  <textarea id="message" className={`${input} resize-none`} rows={5} required name="message" value={formData.message} onChange={onChange} disabled={isSubmitting} placeholder="Tell us how we can help..." />
                 </div>
                 <button type="submit" disabled={isSubmitting} className="group w-full inline-flex items-center justify-center gap-2 bg-secondary text-secondary-foreground px-8 py-4 rounded-xl hover:opacity-90 transition font-semibold disabled:opacity-50">
                   <Send className="h-4 w-4" />
