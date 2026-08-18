@@ -70,8 +70,8 @@ const PrivacyPolicy = () => {
   return (
     <div className="min-h-screen bg-background">
       <Seo
-        title="Medinex Privacy Policy"
-        description="How Medinex collects, stores and protects health data in line with the Nigeria Data Protection Act 2023."
+        title="Privacy Policy - Medinex, Health Infactstructure for Africa."
+        description="The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa. One platform, complete records."
         path="/privacy"
       />
       <Header />

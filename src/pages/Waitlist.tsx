@@ -56,8 +56,8 @@ const Waitlist = () => {
   return (
     <div className="min-h-screen bg-background">
       <Seo
-        title="Join the Medinex Facility Waitlist"
-        description="Register your hospital, clinic, pharmacy or laboratory for early access to Medinex healthcare infrastructure."
+        title="Waitlist - Medinex, Health Infactstructure for Africa."
+        description="The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa. One platform, complete records."
         path="/waitlist"
       />
       <Header />

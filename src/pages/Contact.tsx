@@ -43,8 +43,8 @@ const Contact = () => {
   return (
     <div className="min-h-screen bg-background">
       <Seo
-        title="Contact Medinex"
-        description="Talk to the Medinex team about onboarding your hospital, clinic, pharmacy or laboratory in Nigeria."
+        title="Contact - Medinex, Health Infactstructure for Africa."
+        description="The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa. One platform, complete records."
         path="/contact"
       />
       <Header />

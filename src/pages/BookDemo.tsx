@@ -46,8 +46,8 @@ const BookDemo = () => {
   return (
     <div className="min-h-screen bg-background">
       <Seo
-        title="Book a Medinex Demo"
-        description="Pick a date and time for a guided walkthrough of Medinex for your healthcare facility."
+        title="Book a Demo - Medinex, Health Infactstructure for Africa."
+        description="The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa. One platform, complete records."
         path="/book-demo"
       />
       <Header />
