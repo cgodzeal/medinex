@@ -25,8 +25,8 @@ const TermsOfService = () => {
   return (
     <div className="min-h-screen bg-background">
       <Seo
-        title="Medinex Terms of Service"
-        description="The terms governing use of Medinex healthcare infrastructure by facilities and patients in Nigeria."
+        title="Terms of Service - Medinex, Health Infactstructure for Africa."
+        description="The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa. One platform, complete records."
         path="/terms"
       />
       <Header />

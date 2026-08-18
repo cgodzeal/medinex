@@ -8,8 +8,8 @@ const FeaturesPage = () => {
   return (
     <div className="min-h-screen">
       <Seo
-        title="Medinex Features \u2014 Records, Billing, Pharmacy & Labs"
-        description="Explore Medinex modules: electronic records, appointments, billing, pharmacy and inventory, laboratory results, telemedicine and analytics."
+        title="Features - Medinex, Health Infactstructure for Africa."
+        description="The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa. One platform, complete records."
         path="/features"
       />
       <Header />

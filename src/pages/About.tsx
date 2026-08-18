@@ -15,8 +15,8 @@ const About = () => {
   return (
     <div className="min-h-screen bg-background">
       <Seo
-        title="About Medinex \u2014 Building Nigeria's Health Data Layer"
-        description="Why Medinex exists: a shared, secure infrastructure layer for identity, records, interoperability and payments across Nigerian healthcare."
+        title="About - Medinex, Health Infactstructure for Africa."
+        description="The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa. One platform, complete records."
         path="/about"
       />
       <Header />

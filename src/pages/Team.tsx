@@ -22,8 +22,8 @@ const Team = () => {
   return (
     <div className="min-h-screen bg-background">
       <Seo
-        title="Medinex Founding Team"
-        description="Meet the operators, engineers and designers building Medinex healthcare infrastructure from Lagos, Nigeria."
+        title="Team - Medinex, Health Infactstructure for Africa."
+        description="The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa. One platform, complete records."
         path="/team"
       />
       <Header />

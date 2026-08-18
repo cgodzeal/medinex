@@ -10,10 +10,10 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <Seo
-        title="Medinex \u2014 Healthcare Data Infrastructure for Nigeria"
-        description="The data infrastructure connecting hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Nigeria, with patient records in one place."
+        title="Medinex, Health Infactstructure for Africa."
+        description="The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa. One platform, complete records."
         path="/"
-        jsonLd={{"@context": "https://schema.org", "@type": "Organization", "name": "Medinex", "url": "https://medinex.lovable.app", "description": "Healthcare data infrastructure for Nigeria.", "email": "medinexng@gmail.com", "areaServed": "NG"}}
+        jsonLd={{"@context": "https://schema.org", "@type": "Organization", "name": "Medinex", "url": "https://medinex.lovable.app", "description": "The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa.", "email": "medinexng@gmail.com", "areaServed": "Africa"}}
       />
       <Header />
       <main>
