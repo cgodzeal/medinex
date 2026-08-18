@@ -42,6 +42,10 @@ const Team = () => {
       {/* Team grid — editorial split card */}
       <section className="py-20 sm:py-28">
         <div className="container-responsive">
+          <h2 className="font-display text-3xl sm:text-4xl font-semibold text-foreground mb-10">
+            Founding team
+          </h2>
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {founders.map((m, i) => (
               <article
