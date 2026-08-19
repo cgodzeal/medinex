@@ -2,6 +2,8 @@ import Header from '@/components/Header';
 import SimpleHero from '@/components/home/SimpleHero';
 import SimpleStack from '@/components/home/SimpleStack';
 import SimpleFacilities from '@/components/home/SimpleFacilities';
+import OperatorValue from '@/components/home/OperatorValue';
+import InvestorThesis from '@/components/home/InvestorThesis';
 import SimpleCta from '@/components/home/SimpleCta';
 import Footer from '@/components/Footer';
 import Seo from "@/components/Seo";
@@ -19,7 +21,9 @@ const Index = () => {
       <main>
         <SimpleHero />
         <SimpleStack />
+        <OperatorValue />
         <SimpleFacilities />
+        <InvestorThesis />
         <SimpleCta />
       </main>
       <Footer />
