@@ -9,15 +9,23 @@ import teamBryan from '@/assets/team-bryan.jpg';
 import teamDelvin from '@/assets/team-delvin.jpg';
 import Seo from "@/components/Seo";
 
+const teamOghenero = '/__l5e/assets-v1/556fe17d-0e93-4c21-9f90-a3ddc4d498b9/team-oghenero.jpg';
+const teamRejoice = '/__l5e/assets-v1/72cb6637-cbf0-425c-a9c9-97b159c5dc38/team-rejoice.jpg';
+const teamCathy = '/__l5e/assets-v1/195c5d01-b4e2-4bae-aa4d-81692a0a4105/team-cathy.jpg';
+
 const Team = () => {
   const founders = [
     { name: 'Keston Agboro', role: 'CEO', image: teamKeston, bio: 'Experienced in business management and startup development, with a proven track record of building and scaling successful ventures.' },
     { name: 'Otu Godszeal', role: 'COO', image: teamGodszeal, bio: 'Brings extensive experience in product management and team leadership, driving successful product development and high performing teams.' },
     { name: 'Bryan Ugbosu', role: 'CTO', image: teamBryan, bio: 'Extensive experience in developing and launching products that achieve market impact and business growth.' },
+    { name: 'Dr Enaikato Cathy Ige-Edaba', role: 'Chief Medical Officer', image: teamCathy, bio: 'Medical doctor guiding clinical standards, care quality and safe adoption of digital health tools across partner facilities.' },
     { name: 'Machill Nwoko', role: 'CMO & Team Lead Customer Support', image: teamMachill, bio: 'Proven expertise in marketing and customer relationship management, delivering measurable business growth and strengthened client loyalty.' },
     { name: 'Chioma Ekwulugo', role: 'Team Lead Product Design and User Experience', image: teamChioma, bio: 'Practical experience in translating ideas into impactful designs that enhance user experience and create measurable business outcomes.' },
+    { name: 'Rejoice Monday-Dickson', role: 'Mobile Application Developer', image: teamRejoice, bio: 'Builds the Medinex mobile experience, delivering fast, reliable access to records and care for patients and clinicians.' },
+    { name: 'Oghenero Atakoru', role: 'Business Developer & Marketer', image: teamOghenero, bio: 'Drives facility partnerships and market growth, connecting hospitals, pharmacies and laboratories to the Medinex network.' },
     { name: 'Delvin Keston', role: 'Data Protection Management', image: teamDelvin, bio: 'Experience in data management and product development with a strong focus on data security, ensuring safe, reliable, and compliant solutions.' },
   ];
+
 
   return (
     <div className="min-h-screen bg-background">
