@@ -57,8 +57,24 @@ const SimpleHero = () => {
           <Link to="/staff-portal" className="font-medium text-foreground underline-offset-4 hover:text-secondary hover:underline">
             Staff portal
           </Link>
-          <span>No onboarding fees</span>
+          <span>Free setup and staff training</span>
         </div>
+
+        {/* credibility strip */}
+        <dl className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-border bg-border sm:mt-12 sm:grid-cols-4">
+          {[
+            { k: '6', v: 'Facility types on one layer' },
+            { k: '5', v: 'Infrastructure layers built in' },
+            { k: 'NDPA', v: '2023 aligned data handling' },
+            { k: '24/7', v: 'Records access for patients' },
+          ].map((s) => (
+            <div key={s.v} className="bg-card px-5 py-6">
+              <dt className="font-display text-2xl font-semibold text-foreground sm:text-3xl">{s.k}</dt>
+              <dd className="mt-2 text-xs leading-relaxed text-muted-foreground sm:text-sm">{s.v}</dd>
+            </div>
+          ))}
+        </dl>
+
 
         {/* single quiet product frame */}
         <div className="mt-14 overflow-hidden rounded-2xl border border-border bg-card sm:mt-20">
