@@ -42,7 +42,7 @@ const Team = () => {
         title={<>The people building <span className="text-secondary">Medinex.</span></>}
         description="Operators, engineers, designers and clinicians shaping the future of Nigerian healthcare from Lagos."
         meta={[
-          { label: 'Members', value: '06 founding' },
+          { label: 'Members', value: '09 founding' },
           { label: 'Based in', value: 'Lagos, NG' },
         ]}
       />
