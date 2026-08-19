@@ -13,20 +13,21 @@ const SimpleHero = () => {
 
       <div className="container-responsive relative pt-14 pb-16 sm:pt-24 sm:pb-24">
         <p className="font-mono text-[11px] uppercase tracking-[0.32em] text-secondary">
-          Healthcare data infrastructure
+          Healthcare data infrastructure for Africa
         </p>
 
         <h1 className="font-display mt-6 max-w-4xl text-[clamp(2.25rem,9vw,4.75rem)] font-semibold leading-[1.02] tracking-[-0.03em] text-foreground">
-          One record.
+          The record layer
           <br />
-          Every facility.
+          African healthcare
           <br />
-          <span className="text-secondary">Everywhere in Africa.</span>
+          <span className="text-secondary">will be built on.</span>
         </h1>
 
         <p className="mt-7 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">
-          Medinex is the data layer behind hospitals, clinics, pharmacies, laboratories, dental and eye clinics, so patient information follows the patient.
+          Medinex is the health data infrastructure behind hospitals, clinics, pharmacies, laboratories, dental and eye clinics. One connected record, one operating layer, built for facilities that intend to scale.
         </p>
+
 
         <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
           <a
@@ -56,8 +57,24 @@ const SimpleHero = () => {
           <Link to="/staff-portal" className="font-medium text-foreground underline-offset-4 hover:text-secondary hover:underline">
             Staff portal
           </Link>
-          <span>No onboarding fees</span>
+          <span>Free setup and staff training</span>
         </div>
+
+        {/* credibility strip */}
+        <dl className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-border bg-border sm:mt-12 sm:grid-cols-4">
+          {[
+            { k: '6', v: 'Facility types on one layer' },
+            { k: '5', v: 'Infrastructure layers built in' },
+            { k: 'NDPA', v: '2023 aligned data handling' },
+            { k: '24/7', v: 'Records access for patients' },
+          ].map((s) => (
+            <div key={s.v} className="bg-card px-5 py-6">
+              <dt className="font-display text-2xl font-semibold text-foreground sm:text-3xl">{s.k}</dt>
+              <dd className="mt-2 text-xs leading-relaxed text-muted-foreground sm:text-sm">{s.v}</dd>
+            </div>
+          ))}
+        </dl>
+
 
         {/* single quiet product frame */}
         <div className="mt-14 overflow-hidden rounded-2xl border border-border bg-card sm:mt-20">
