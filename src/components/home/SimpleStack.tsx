@@ -17,18 +17,28 @@ const SimpleStack = () => {
           </h2>
         </div>
 
-        <ul className="mt-10 border-t border-border sm:mt-14">
-          {layers.map((l) => (
-            <li
+        <div className="mt-10 grid gap-4 sm:mt-14 sm:grid-cols-2 lg:grid-cols-3">
+          {layers.map((l, i) => (
+            <article
               key={l.n}
-              className="group grid grid-cols-[auto_1fr] items-baseline gap-x-5 gap-y-1 border-b border-border py-6 transition-colors hover:bg-muted/40 sm:grid-cols-[auto_minmax(0,18rem)_1fr] sm:gap-x-8 sm:px-2"
+              className={`group relative overflow-hidden rounded-3xl border border-border bg-card p-7 transition-all hover:-translate-y-1 hover:border-secondary/40 hover:shadow-xl sm:p-8 ${
+                i === 0 ? 'sm:col-span-2 lg:col-span-1 lg:row-span-2 lg:flex lg:flex-col lg:justify-between' : ''
+              }`}
             >
-              <span className="font-mono text-xs text-secondary">{l.n}</span>
-              <h3 className="font-display text-lg font-semibold text-foreground sm:text-xl">{l.title}</h3>
-              <p className="col-start-2 text-sm text-muted-foreground sm:col-start-3 sm:text-base">{l.copy}</p>
-            </li>
+              <span className="pointer-events-none absolute -right-8 -top-10 font-display text-[7rem] font-semibold leading-none text-secondary/[0.07] transition-colors group-hover:text-secondary/[0.13]">
+                {l.n}
+              </span>
+              <div className="relative">
+                <span className="font-mono text-xs text-secondary">{l.n}</span>
+                <h3 className="font-display mt-4 text-xl font-semibold text-foreground">{l.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{l.copy}</p>
+              </div>
+              <div className="relative mt-6 h-px w-full bg-border">
+                <div className="h-px w-0 bg-secondary transition-all duration-500 group-hover:w-full" />
+              </div>
+            </article>
           ))}
-        </ul>
+        </div>
       </div>
     </section>
   );
