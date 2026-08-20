@@ -29,46 +29,50 @@ const outcomes = [
 const OperatorValue = () => {
   return (
     <section className="bg-background py-16 sm:py-24">
-      <div className="container-responsive">
-        <div className="max-w-2xl">
-          <p className="font-mono text-[11px] uppercase tracking-[0.32em] text-secondary">For owners and administrators</p>
+      <div className="container-responsive grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
+        <div className="lg:sticky lg:top-28 lg:self-start">
+          <p className="font-mono text-[11px] uppercase tracking-[0.32em] text-secondary">
+            For owners and administrators
+          </p>
           <h2 className="font-display mt-5 text-3xl font-semibold leading-[1.08] tracking-tight text-foreground sm:text-4xl">
             Run a tighter facility on infrastructure you do not have to build.
           </h2>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
-            Medinex replaces paper files, disconnected spreadsheets and standalone software with one operating layer for clinical, financial and administrative work.
+            Medinex replaces paper files, disconnected spreadsheets and standalone software with one operating layer for
+            clinical, financial and administrative work.
           </p>
-        </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-14 sm:grid-cols-2">
-          {outcomes.map((o) => (
-            <article
-              key={o.title}
-              className="rounded-2xl border border-border bg-card p-6 transition-colors hover:border-secondary/50 sm:p-8"
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <a
+              href={FACILITY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center justify-center gap-2 rounded-full bg-secondary px-7 py-4 text-sm font-semibold text-secondary-foreground shadow-lg shadow-secondary/20 transition-transform hover:-translate-y-0.5"
             >
-              <o.icon className="h-5 w-5 text-secondary" />
-              <h3 className="font-display mt-5 text-lg font-semibold text-foreground sm:text-xl">{o.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{o.copy}</p>
-            </article>
-          ))}
+              Register your facility <ArrowUpRight className="h-4 w-4" />
+            </a>
+            <Link
+              to="/pricing"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-border px-7 py-4 text-sm font-semibold text-foreground transition-colors hover:border-secondary/50 hover:text-secondary"
+            >
+              See plans and pricing <ArrowUpRight className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
 
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-          <a
-            href={FACILITY_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group inline-flex items-center justify-center gap-2 rounded-full bg-secondary px-7 py-4 text-sm font-semibold text-secondary-foreground transition-transform hover:-translate-y-0.5"
-          >
-            Register your facility <ArrowUpRight className="h-4 w-4" />
-          </a>
-          <Link
-            to="/pricing"
-            className="inline-flex items-center justify-center gap-2 rounded-full border border-border px-7 py-4 text-sm font-semibold text-foreground transition-colors hover:border-secondary/50 hover:text-secondary"
-          >
-            See plans and pricing <ArrowUpRight className="h-4 w-4" />
-          </Link>
-        </div>
+        <ul className="border-t border-border">
+          {outcomes.map((o) => (
+            <li key={o.title} className="group flex gap-5 border-b border-border py-7 sm:gap-7 sm:py-8">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-muted text-secondary transition-colors group-hover:bg-secondary group-hover:text-secondary-foreground">
+                <o.icon className="h-5 w-5" />
+              </span>
+              <div>
+                <h3 className="font-display text-lg font-semibold text-foreground sm:text-xl">{o.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{o.copy}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );
