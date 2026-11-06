@@ -21,6 +21,15 @@ const navColumns = [
     ],
   },
   {
+    title: 'Access',
+    links: [
+      { to: 'https://hospitalrecords.lovable.app/auth', label: 'Facility Sign In' },
+      { to: 'https://hospitalrecords.lovable.app/auth', label: 'Register Facility' },
+      { to: 'https://hospitalrecords.lovable.app/patient/auth', label: 'Patient Portal' },
+      { to: '/staff-portal', label: 'Staff Portal' },
+    ],
+  },
+  {
     title: 'Legal',
     links: [
       { to: '/privacy', label: 'Privacy Policy' },
@@ -145,7 +154,7 @@ const Footer = () => {
           </div>
 
           {/* Link columns */}
-          <div className="col-span-12 md:col-span-6 lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8">
+          <div className="col-span-12 md:col-span-6 lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-8">
             {navColumns.map((col, i) => (
               <div key={col.title}>
                 <div className="flex items-center gap-2 mb-6">
@@ -162,6 +171,7 @@ const Footer = () => {
                     <li key={l.to + l.label}>
                       <Link
                         to={l.to}
+                        {...(l.to.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                         className="group inline-flex items-center gap-1.5 text-sm text-primary-foreground/75 hover:text-secondary transition"
                       >
                         <span className="relative">

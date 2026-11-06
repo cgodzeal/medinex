@@ -47,6 +47,14 @@ const Header = () => {
               href="https://hospitalrecords.lovable.app/auth"
               target="_blank"
               rel="noopener noreferrer"
+              className="px-4 py-2 text-sm font-semibold text-foreground hover:text-accent transition-colors rounded-lg border border-border hover:border-accent/50"
+            >
+              Sign In
+            </a>
+            <a
+              href="https://hospitalrecords.lovable.app/auth"
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-secondary text-secondary-foreground px-5 py-2.5 rounded-lg hover:opacity-90 transition-all font-medium text-sm"
             >
               Register Now
@@ -82,7 +90,16 @@ const Header = () => {
                 {item.label}
               </Link>
             ))}
-            <div className="px-4 pt-4">
+            <div className="px-4 pt-4 grid gap-2">
+              <a
+                href="https://hospitalrecords.lovable.app/auth"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full border border-border text-foreground px-6 py-3 rounded-lg font-semibold text-center hover:border-accent/50"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Facility Sign In
+              </a>
               <a
                 href="https://hospitalrecords.lovable.app/auth"
                 target="_blank"
