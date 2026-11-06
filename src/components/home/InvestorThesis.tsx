@@ -26,7 +26,7 @@ const pillars = [
 
 const InvestorThesis = () => {
   return (
-    <section className="bg-primary py-16 text-primary-foreground sm:py-24">
+    <section id="for-investors" className="scroll-mt-20 bg-primary py-16 text-primary-foreground sm:py-24">
       <div className="container-responsive">
         <div className="max-w-2xl">
           <p className="font-mono text-[11px] uppercase tracking-[0.32em] text-secondary">The thesis</p>

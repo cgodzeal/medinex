@@ -65,6 +65,9 @@ const SimpleHero = () => {
             </div>
 
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-primary-foreground/50">
+              <a href={FACILITY_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-secondary underline-offset-4 hover:underline">
+                Facility sign in
+              </a>
               <Link to="/book-demo" className="font-medium text-primary-foreground underline-offset-4 hover:text-secondary hover:underline">
                 Book a demo
               </Link>
@@ -72,6 +75,11 @@ const SimpleHero = () => {
                 Staff portal
               </Link>
               <span>Free setup and staff training</span>
+            </div>
+
+            <div className="mt-8 inline-flex rounded-full border border-primary-foreground/15 bg-primary-foreground/5 p-1 text-xs font-semibold sm:text-sm">
+              <a href="#for-facilities" className="rounded-full bg-secondary px-4 py-2 text-secondary-foreground">For facilities</a>
+              <a href="#for-investors" className="rounded-full px-4 py-2 text-primary-foreground/80 hover:text-secondary">For investors</a>
             </div>
           </div>
 

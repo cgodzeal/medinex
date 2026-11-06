@@ -36,37 +36,45 @@
   .gap-responsive { @apply gap-4 sm:gap-6 lg:gap-8; }
 
   .container-responsive { @apply max-w-7xl mx-auto px-responsive; }
+
+  .hero-grid {
+    background-image:
+      linear-gradient(hsl(var(--primary-foreground) / 0.5) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--primary-foreground) / 0.5) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at top, black 30%, transparent 75%);
+  }
 }
 
 @layer base {
   :root {
-    --background: 210 20% 98%;
-    --foreground: 220 30% 10%;
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
 
     --card: 0 0% 100%;
-    --card-foreground: 220 30% 10%;
+    --card-foreground: 222 47% 11%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 30% 10%;
+    --popover-foreground: 222 47% 11%;
 
-    --primary: 270 50% 15%;
-    --primary-foreground: 270 20% 98%;
+    --primary: 222 47% 11%;
+    --primary-foreground: 210 40% 98%;
 
-    --secondary: 270 70% 55%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 199 92% 60%;
+    --secondary-foreground: 222 47% 11%;
 
-    --muted: 270 15% 95%;
-    --muted-foreground: 270 10% 46%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 42%;
 
-    --accent: 280 80% 65%;
-    --accent-foreground: 270 50% 15%;
+    --accent: 239 84% 67%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 270 15% 90%;
-    --input: 270 15% 90%;
-    --ring: 270 70% 55%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 199 92% 60%;
 
     --radius: 0.75rem;
 
