@@ -1,0 +1,1 @@
+- Keep homepage sections as focused components under `src/components/home` and compose them in `src/pages/Index.tsx` so each audience section can evolve independently.
