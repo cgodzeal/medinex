@@ -42,10 +42,10 @@ const steps = [
 ];
 
 const rollout = [
-  { k: 'Day 1', v: 'Facility setup, departments and staff roles' },
-  { k: 'Day 1', v: 'Role based staff training, free of charge' },
-  { k: 'Day 2', v: 'Live, assisted go-live with onboarding support' },
-  { k: 'Always', v: 'Runs on your existing laptops, tablets and phones' },
+  { k: 'Setup', v: 'Facility, departments and staff roles configured' },
+  { k: 'Training', v: 'Staff training included at no charge' },
+  { k: 'Go live', v: 'Guided launch with onboarding support' },
+  { k: 'Devices', v: 'Use existing computers, tablets and phones' },
 ];
 
 const FacilityWorkflow = () => {
@@ -54,7 +54,7 @@ const FacilityWorkflow = () => {
   const Icon = step.icon;
 
   return (
-    <section id="for-facilities" className="scroll-mt-20 bg-background py-16 sm:py-24">
+    <section id="for-facilities" className="scroll-mt-24 bg-background py-16 sm:py-24">
       <div className="container-responsive">
         <div className="max-w-2xl">
           <p className="font-mono text-[11px] uppercase tracking-[0.32em] text-accent">For healthcare facilities</p>
@@ -79,7 +79,7 @@ const FacilityWorkflow = () => {
                   : 'border-border bg-card text-muted-foreground hover:border-accent/50 hover:text-foreground'
               }`}
             >
-              <span className="font-mono text-[10px] text-secondary">0{i + 1}</span>
+              <span className="font-mono text-[10px] text-primary">0{i + 1}</span>
               {s.label}
             </button>
           ))}
@@ -89,7 +89,7 @@ const FacilityWorkflow = () => {
           <article className="relative overflow-hidden rounded-3xl border border-border bg-card p-6 sm:p-10">
             <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-secondary/15 blur-3xl" />
             <div className="relative">
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary text-secondary">
+              <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-secondary/20 text-primary">
                 <Icon className="h-6 w-6" />
               </div>
               <h3 className="font-display mt-6 text-2xl font-semibold text-foreground sm:text-3xl">{step.title}</h3>
@@ -104,13 +104,13 @@ const FacilityWorkflow = () => {
             </div>
           </article>
 
-          <aside className="rounded-3xl bg-primary p-6 text-primary-foreground sm:p-8">
-            <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-secondary">Go live in 48 hours</p>
+          <aside className="rounded-lg border border-border bg-secondary/25 p-6 text-foreground sm:p-8">
+            <p className="font-mono text-xs uppercase text-primary">Setup and staff training included</p>
             <ol className="mt-6 space-y-5">
               {rollout.map((r) => (
                 <li key={r.v} className="flex gap-4">
-                  <span className="w-14 shrink-0 font-display text-sm font-semibold text-secondary">{r.k}</span>
-                  <span className="text-sm leading-relaxed text-primary-foreground/75">{r.v}</span>
+                  <span className="w-16 shrink-0 font-display text-sm font-semibold text-primary">{r.k}</span>
+                  <span className="text-sm leading-relaxed text-muted-foreground">{r.v}</span>
                 </li>
               ))}
             </ol>
@@ -119,7 +119,7 @@ const FacilityWorkflow = () => {
                 href={FACILITY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-secondary px-5 py-3 text-sm font-semibold text-secondary-foreground"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground"
               >
                 Register facility <ArrowUpRight className="h-4 w-4" />
               </a>
@@ -127,7 +127,7 @@ const FacilityWorkflow = () => {
                 href={FACILITY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-full border border-primary-foreground/25 px-5 py-3 text-sm font-semibold hover:border-secondary hover:text-secondary"
+                className="inline-flex items-center justify-center gap-2 rounded-md border border-border px-5 py-3 text-sm font-semibold text-foreground hover:border-primary hover:text-primary"
               >
                 Sign in <ArrowUpRight className="h-4 w-4" />
               </a>

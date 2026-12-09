@@ -5,6 +5,8 @@ import SimpleFacilities from '@/components/home/SimpleFacilities';
 import OperatorValue from '@/components/home/OperatorValue';
 import InvestorThesis from '@/components/home/InvestorThesis';
 import FacilityWorkflow from '@/components/home/FacilityWorkflow';
+import FacilityNetwork from '@/components/home/FacilityNetwork';
+import DeviceFinancing from '@/components/home/DeviceFinancing';
 import SimpleCta from '@/components/home/SimpleCta';
 import Footer from '@/components/Footer';
 import Seo from "@/components/Seo";
@@ -22,7 +24,9 @@ const Index = () => {
       <main>
         <SimpleHero />
         <FacilityWorkflow />
+        <FacilityNetwork />
         <OperatorValue />
+        <DeviceFinancing />
         <SimpleStack />
         <SimpleFacilities />
         <InvestorThesis />

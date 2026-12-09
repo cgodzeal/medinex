@@ -6,30 +6,30 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="bg-card/80 backdrop-blur-lg sticky top-0 z-50 border-b border-border">
+    <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-lg">
       <div className="container-responsive">
-        <div className="flex justify-between items-center h-16 sm:h-20">
+        <div className="flex h-20 items-center justify-between sm:h-24">
           <Link to="/" className="flex items-center shrink-0">
             <img
               src="/lovable-uploads/f78c4d3f-f40a-4c74-adbd-64f486b76cf4.png"
               alt="Medinex Logo"
-              className="h-12 sm:h-14 w-auto"
+              className="h-14 w-auto sm:h-16"
             />
           </Link>
 
           <nav className="hidden lg:flex items-center gap-1">
             {[
-              { to: '/', label: 'Home' },
-              { to: '/about', label: 'About' },
-              { to: '/team', label: 'Team' },
+              { to: '/#for-facilities', label: 'Facilities' },
+              { to: '/#facility-network', label: 'Referrals' },
+              { to: '/#device-financing', label: 'Device financing' },
+              { to: '/#for-investors', label: 'Investors' },
               { to: '/features', label: 'Features' },
               { to: '/pricing', label: 'Pricing' },
-              { to: '/contact', label: 'Contact' },
             ].map((item) => (
               <Link
                 key={item.to}
                 to={item.to}
-                className="px-4 py-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors rounded-lg hover:bg-muted"
+                className="rounded-md px-2.5 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
               >
                 {item.label}
               </Link>
@@ -39,7 +39,7 @@ const Header = () => {
           <div className="hidden lg:flex items-center gap-2">
             <Link
               to="/staff-portal"
-              className="px-4 py-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors rounded-lg hover:bg-muted"
+              className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
             >
               Staff Portal
             </Link>
@@ -47,7 +47,7 @@ const Header = () => {
               href="https://hospitalrecords.lovable.app/auth"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-4 py-2 text-sm font-semibold text-foreground hover:text-accent transition-colors rounded-lg border border-border hover:border-accent/50"
+              className="rounded-md border border-border px-3 py-2 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
             >
               Sign In
             </a>
@@ -55,7 +55,7 @@ const Header = () => {
               href="https://hospitalrecords.lovable.app/auth"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-secondary text-secondary-foreground px-5 py-2.5 rounded-lg hover:opacity-90 transition-all font-medium text-sm"
+              className="rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
             >
               Register Now
             </a>
@@ -73,9 +73,10 @@ const Header = () => {
         {isMenuOpen && (
           <div className="lg:hidden py-4 space-y-1 border-t border-border animate-fade-in">
              {[
-              { to: '/', label: 'Home' },
-              { to: '/about', label: 'About' },
-              { to: '/team', label: 'Team' },
+              { to: '/#for-facilities', label: 'Facilities' },
+              { to: '/#facility-network', label: 'Referrals' },
+              { to: '/#device-financing', label: 'Device financing' },
+              { to: '/#for-investors', label: 'Investors' },
               { to: '/features', label: 'Features' },
               { to: '/pricing', label: 'Pricing' },
               { to: '/contact', label: 'Contact' },
@@ -84,7 +85,7 @@ const Header = () => {
               <Link
                 key={item.to}
                 to={item.to}
-                className="block px-4 py-3 text-foreground hover:bg-muted rounded-lg transition-colors font-medium"
+                className="block rounded-md px-4 py-3 font-medium text-foreground transition-colors hover:bg-muted"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {item.label}
@@ -95,7 +96,7 @@ const Header = () => {
                 href="https://hospitalrecords.lovable.app/auth"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block w-full border border-border text-foreground px-6 py-3 rounded-lg font-semibold text-center hover:border-accent/50"
+                className="block w-full rounded-md border border-border px-6 py-3 text-center font-semibold text-foreground hover:border-primary hover:text-primary"
                 onClick={() => setIsMenuOpen(false)}
               >
                 Facility Sign In
@@ -104,7 +105,7 @@ const Header = () => {
                 href="https://hospitalrecords.lovable.app/auth"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block w-full bg-secondary text-secondary-foreground px-6 py-3 rounded-lg hover:opacity-90 transition-all font-medium text-center"
+                className="block w-full rounded-md bg-primary px-6 py-3 text-center font-semibold text-primary-foreground transition-opacity hover:opacity-90"
                 onClick={() => setIsMenuOpen(false)}
               >
                 Register Now

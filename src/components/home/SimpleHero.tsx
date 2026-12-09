@@ -1,117 +1,79 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import dashboardImg from '@/assets/dashboard-screenshot.jpg';
+import { FACILITY_PORTAL_URL, PATIENT_PORTAL_URL } from '@/lib/contact-links';
 
-const FACILITY_URL = 'https://hospitalrecords.lovable.app/auth';
-const PATIENT_URL = 'https://hospitalrecords.lovable.app/patient/auth';
+const facilityTypes = ['Hospitals', 'Clinics', 'Pharmacies', 'Laboratories', 'Dental', 'Eye care'];
 
-const stats = [
-  { k: '6', v: 'Facility types on one layer' },
-  { k: '5', v: 'Infrastructure layers built in' },
-  { k: 'NDPA', v: '2023 aligned data handling' },
-  { k: '24/7', v: 'Records access for patients' },
-];
+const SimpleHero = () => (
+  <section className="bg-background pb-14 pt-14 sm:pb-20 sm:pt-20">
+    <div className="container-responsive">
+      <div className="mx-auto max-w-4xl text-center">
+        <p className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary/20 px-4 py-2 font-mono text-xs uppercase text-primary">
+          <span className="h-2 w-2 rounded-full bg-primary" aria-hidden="true" />
+          Health data infrastructure for Africa
+        </p>
+        <h1 className="font-display mx-auto mt-6 max-w-4xl text-4xl font-semibold leading-tight text-foreground sm:text-5xl lg:text-6xl">
+          One connected record. A stronger care network.
+        </h1>
+        <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+          Medinex connects health records, facility operations and referrals, helping care teams work across hospitals, clinics, pharmacies and specialist services.
+        </p>
 
-const SimpleHero = () => {
-  return (
-    <section className="relative overflow-hidden bg-primary text-primary-foreground">
-      {/* ambient purple light */}
-      <div className="pointer-events-none absolute -left-24 -top-24 h-[380px] w-[380px] rounded-full bg-secondary/30 blur-[130px]" />
-      <div className="pointer-events-none absolute -right-32 top-40 h-[420px] w-[420px] rounded-full bg-accent/20 blur-[150px]" />
-      <div className="hero-grid pointer-events-none absolute inset-0 opacity-[0.09]" />
-
-      <div className="container-responsive relative pt-14 pb-0 sm:pt-24">
-        <div className="grid items-end gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
-          <div>
-            <span className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/15 bg-primary-foreground/5 px-4 py-1.5 font-mono text-[10px] uppercase tracking-[0.28em] text-secondary sm:text-[11px]">
-              <span className="h-1.5 w-1.5 rounded-full bg-secondary" />
-              Health data infrastructure for Africa
-            </span>
-
-            <h1 className="font-display mt-7 text-[clamp(2.35rem,9vw,4.9rem)] font-semibold leading-[0.98] tracking-[-0.035em]">
-              The record layer
-              <br />
-              African healthcare
-              <br />
-              <span className="bg-gradient-to-r from-secondary via-accent to-secondary bg-clip-text text-transparent">
-                will be built on.
-              </span>
-            </h1>
-
-            <p className="mt-7 max-w-lg text-base leading-relaxed text-primary-foreground/70 sm:text-lg">
-              Medinex is the health data infrastructure behind hospitals, clinics, pharmacies, laboratories, dental and
-              eye clinics. One connected record, one operating layer, built for facilities that intend to scale.
-            </p>
-
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <a
-                href={FACILITY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-secondary px-7 py-4 text-sm font-semibold text-secondary-foreground shadow-lg shadow-secondary/25 transition-transform hover:-translate-y-0.5"
-              >
-                Register your facility
-                <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
-              <a
-                href={PATIENT_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex items-center justify-center gap-2 rounded-full border border-primary-foreground/25 bg-primary-foreground/5 px-7 py-4 text-sm font-semibold text-primary-foreground backdrop-blur transition-colors hover:border-secondary/60 hover:text-secondary"
-              >
-                I am a patient
-                <ArrowUpRight className="h-4 w-4" />
-              </a>
-            </div>
-
-            <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-primary-foreground/50">
-              <a href={FACILITY_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-secondary underline-offset-4 hover:underline">
-                Facility sign in
-              </a>
-              <Link to="/book-demo" className="font-medium text-primary-foreground underline-offset-4 hover:text-secondary hover:underline">
-                Book a demo
-              </Link>
-              <Link to="/staff-portal" className="font-medium text-primary-foreground underline-offset-4 hover:text-secondary hover:underline">
-                Staff portal
-              </Link>
-              <span>Free setup and staff training</span>
-            </div>
-
-            <div className="mt-8 inline-flex rounded-full border border-primary-foreground/15 bg-primary-foreground/5 p-1 text-xs font-semibold sm:text-sm">
-              <a href="#for-facilities" className="rounded-full bg-secondary px-4 py-2 text-secondary-foreground">For facilities</a>
-              <a href="#for-investors" className="rounded-full px-4 py-2 text-primary-foreground/80 hover:text-secondary">For investors</a>
-            </div>
-          </div>
-
-          {/* credibility rail */}
-          <dl className="grid grid-cols-2 gap-3 lg:grid-cols-1 lg:gap-0 lg:divide-y lg:divide-primary-foreground/10 lg:border-t lg:border-primary-foreground/10">
-            {stats.map((s) => (
-              <div
-                key={s.v}
-                className="rounded-2xl border border-primary-foreground/10 bg-primary-foreground/[0.04] px-5 py-5 backdrop-blur lg:rounded-none lg:border-0 lg:bg-transparent lg:px-0 lg:py-5"
-              >
-                <dt className="font-display text-2xl font-semibold text-secondary sm:text-3xl">{s.k}</dt>
-                <dd className="mt-1.5 text-xs leading-relaxed text-primary-foreground/60 sm:text-sm">{s.v}</dd>
-              </div>
-            ))}
-          </dl>
+        <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
+          <a
+            href={FACILITY_PORTAL_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
+          >
+            Register Now <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
+          <a
+            href={FACILITY_PORTAL_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2 rounded-lg border border-border px-6 py-3.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
+          >
+            Facility sign in <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </a>
         </div>
 
-        {/* product frame lifted over the fold */}
-        <div className="relative mt-14 sm:mt-20">
-          <div className="overflow-hidden rounded-t-3xl border border-primary-foreground/10 bg-card shadow-2xl">
-            <div className="flex items-center gap-2 border-b border-border bg-muted/60 px-4 py-3">
-              <span className="h-2.5 w-2.5 rounded-full bg-muted-foreground/25" />
-              <span className="h-2.5 w-2.5 rounded-full bg-muted-foreground/25" />
-              <span className="h-2.5 w-2.5 rounded-full bg-secondary/50" />
-              <span className="ml-3 font-mono text-[11px] text-muted-foreground">Facility dashboard preview</span>
-            </div>
-            <img src={dashboardImg} alt="Medinex facility dashboard" className="w-full" loading="eager" />
-          </div>
+        <div className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm">
+          <Link to="/book-demo" className="font-medium text-primary underline-offset-4 hover:underline">Book a demo</Link>
+          <a href={PATIENT_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-muted-foreground underline-offset-4 hover:text-primary hover:underline">Patient portal</a>
+          <Link to="/staff-portal" className="font-medium text-muted-foreground underline-offset-4 hover:text-primary hover:underline">Staff portal</Link>
         </div>
+
+        <nav aria-label="Explore Medinex" className="mt-8 flex flex-wrap items-center justify-center gap-2">
+          <a href="#for-facilities" className="rounded-full bg-secondary/20 px-4 py-2 text-sm font-semibold text-primary transition-colors hover:bg-secondary/30">For facilities</a>
+          <a href="#for-investors" className="rounded-full px-4 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:bg-muted hover:text-foreground">For investors</a>
+          <a href="#facility-network" className="rounded-full px-4 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:bg-muted hover:text-foreground">Facility network</a>
+        </nav>
+
+        <ul className="mt-8 flex flex-wrap justify-center gap-2" aria-label="Facility types">
+          {facilityTypes.map((type) => (
+            <li key={type} className="rounded-md border border-border bg-card px-3 py-1.5 text-xs font-medium text-muted-foreground sm:text-sm">{type}</li>
+          ))}
+        </ul>
       </div>
-    </section>
-  );
-};
+
+      <figure className="mx-auto mt-12 max-w-5xl overflow-hidden rounded-xl border border-border bg-card shadow-sm sm:mt-16">
+        <figcaption className="flex items-center gap-2 border-b border-border bg-muted px-4 py-3">
+          <span className="h-2.5 w-2.5 rounded-full bg-primary/30" aria-hidden="true" />
+          <span className="h-2.5 w-2.5 rounded-full bg-primary/30" aria-hidden="true" />
+          <span className="h-2.5 w-2.5 rounded-full bg-primary/60" aria-hidden="true" />
+          <span className="ml-2 text-xs font-medium text-muted-foreground">Facility dashboard preview</span>
+          <span className="sr-only">A preview of the Medinex facility dashboard</span>
+        </figcaption>
+        <img src={dashboardImg} alt="Medinex facility dashboard showing health records and daily operations" className="block h-auto w-full" loading="eager" />
+      </figure>
+
+      <a href="#for-facilities" className="mx-auto mt-8 inline-flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-primary">
+        Explore facility tools <ArrowDown className="h-4 w-4" aria-hidden="true" />
+      </a>
+    </div>
+  </section>
+);
 
 export default SimpleHero;

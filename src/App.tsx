@@ -16,6 +16,7 @@ import TermsOfService from "./pages/TermsOfService";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import NotFound from "./pages/NotFound";
 import StaffPortal from "./pages/StaffPortal";
+import WhatsAppFab from "./components/WhatsAppFab";
 
 const queryClient = new QueryClient();
 
@@ -39,6 +40,7 @@ const App = () => (
           <Route path="/staff-portal" element={<StaffPortal />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
+        <WhatsAppFab />
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>
