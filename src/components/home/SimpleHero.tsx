@@ -58,7 +58,7 @@ const SimpleHero = () => (
         </ul>
       </div>
 
-      <figure className="mx-auto mt-12 max-w-5xl overflow-hidden rounded-xl border border-border bg-card shadow-sm sm:mt-16">
+      <figure className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border border-border bg-card shadow-sm sm:mt-16">
         <figcaption className="flex items-center gap-2 border-b border-border bg-muted px-4 py-3">
           <span className="h-2.5 w-2.5 rounded-full bg-primary/30" aria-hidden="true" />
           <span className="h-2.5 w-2.5 rounded-full bg-primary/30" aria-hidden="true" />

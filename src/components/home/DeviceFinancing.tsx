@@ -1,5 +1,6 @@
 import { ArrowUpRight, Laptop, Printer, ShieldCheck, Tablet, Tv } from 'lucide-react';
 import { getWhatsAppLink } from '@/lib/contact-links';
+import { DEVICE_FINANCING_DOWN_PAYMENT_PERCENT } from '@/lib/device-financing';
 
 const devices = [
   { icon: Laptop, name: 'Laptops', use: 'For reception, consultation, records and billing.' },
@@ -26,7 +27,7 @@ const DeviceFinancing = () => {
 
             <div className="mt-7 grid gap-3 sm:grid-cols-2">
               <div className="rounded-lg border border-border bg-secondary/35 p-4">
-                <p className="font-display text-2xl font-semibold text-primary">30%</p>
+                <p className="font-display text-2xl font-semibold text-primary">{DEVICE_FINANCING_DOWN_PAYMENT_PERCENT}%</p>
                 <p className="mt-1 text-sm leading-relaxed text-muted-foreground">Down payment to get started</p>
               </div>
               <div className="rounded-lg border border-border bg-secondary/35 p-4">

@@ -79,15 +79,14 @@ const FacilityWorkflow = () => {
                   : 'border-border bg-card text-muted-foreground hover:border-accent/50 hover:text-foreground'
               }`}
             >
-              <span className="font-mono text-[10px] text-primary">0{i + 1}</span>
+              <span className={`font-mono text-[10px] ${active === i ? 'text-primary-foreground/80' : 'text-primary'}`}>0{i + 1}</span>
               {s.label}
             </button>
           ))}
         </div>
 
         <div className="mt-6 grid gap-6 lg:grid-cols-[1.3fr_0.7fr]">
-          <article className="relative overflow-hidden rounded-3xl border border-border bg-card p-6 sm:p-10">
-            <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-secondary/15 blur-3xl" />
+          <article className="relative overflow-hidden rounded-lg border border-border bg-card p-6 sm:p-10">
             <div className="relative">
               <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-secondary/20 text-primary">
                 <Icon className="h-6 w-6" />
