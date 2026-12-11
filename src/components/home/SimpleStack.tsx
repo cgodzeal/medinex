@@ -21,7 +21,7 @@ const SimpleStack = () => {
           {layers.map((l, i) => (
             <article
               key={l.n}
-              className={`group relative overflow-hidden rounded-3xl border border-border bg-card p-7 transition-all hover:-translate-y-1 hover:border-secondary/40 hover:shadow-xl sm:p-8 ${
+              className={`group relative overflow-hidden rounded-lg border border-border bg-card p-7 transition-all hover:-translate-y-1 hover:border-secondary/40 hover:shadow-xl sm:p-8 ${
                 i === 0 ? 'sm:col-span-2 lg:col-span-1 lg:row-span-2 lg:flex lg:flex-col lg:justify-between' : ''
               }`}
             >

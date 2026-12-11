@@ -63,7 +63,7 @@ const OperatorValue = () => {
         <ul className="border-t border-border">
           {outcomes.map((o) => (
             <li key={o.title} className="group flex gap-5 border-b border-border py-7 sm:gap-7 sm:py-8">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-muted text-secondary transition-colors group-hover:bg-secondary group-hover:text-secondary-foreground">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-muted text-secondary transition-colors group-hover:bg-secondary group-hover:text-secondary-foreground">
                 <o.icon className="h-5 w-5" />
               </span>
               <div>

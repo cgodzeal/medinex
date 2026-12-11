@@ -1,7 +1,7 @@
-import { ArrowDown, ArrowUpRight } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import dashboardImg from '@/assets/dashboard-screenshot.jpg';
-import { FACILITY_PORTAL_URL, PATIENT_PORTAL_URL } from '@/lib/contact-links';
+import { FACILITY_PORTAL_URL, PATIENT_PORTAL_URL, getWhatsAppLink } from '@/lib/contact-links';
 
 const facilityTypes = ['Hospitals', 'Clinics', 'Pharmacies', 'Laboratories', 'Dental', 'Eye care'];
 
@@ -43,6 +43,9 @@ const SimpleHero = () => (
           <Link to="/book-demo" className="font-medium text-primary underline-offset-4 hover:underline">Book a demo</Link>
           <a href={PATIENT_PORTAL_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-muted-foreground underline-offset-4 hover:text-primary hover:underline">Patient portal</a>
           <Link to="/staff-portal" className="font-medium text-muted-foreground underline-offset-4 hover:text-primary hover:underline">Staff portal</Link>
+          <a href={getWhatsAppLink()} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-medium text-muted-foreground underline-offset-4 hover:text-primary hover:underline">
+            <MessageCircle className="h-4 w-4" aria-hidden="true" /> WhatsApp Medinex
+          </a>
         </div>
 
         <nav aria-label="Explore Medinex" className="mt-8 flex flex-wrap items-center justify-center gap-2">
