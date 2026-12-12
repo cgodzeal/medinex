@@ -1,4 +1,4 @@
-- [ ] Refresh global site colors to white and purple.
-- [ ] Rebuild homepage information for facilities and investors, including facility-to-facility connections and patient referrals.
-- [ ] Add device financing details, WhatsApp inquiry links, and facility sign-in/register access.
-- [ ] Verify desktop/mobile homepage and review build diagnostics.
+- [x] Refresh global site colors to white and purple.
+- [x] Rebuild homepage information for facilities and investors, including facility-to-facility connections and patient referrals.
+- [x] Add device financing details, WhatsApp inquiry links, and facility sign-in/register access.
+- [x] Verify desktop/mobile homepage and review build diagnostics.

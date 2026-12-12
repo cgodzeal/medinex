@@ -1,1 +1,2 @@
 - Keep homepage sections as focused components under `src/components/home` and compose them in `src/pages/Index.tsx` so each audience section can evolve independently.
+- Keep shared portal destinations and WhatsApp links in `src/lib/contact-links.ts`, and mount the reusable WhatsApp entry point in `src/App.tsx` so access stays consistent across pages.

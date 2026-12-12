@@ -69,7 +69,7 @@ const SimpleHero = () => (
           <span className="ml-2 text-xs font-medium text-muted-foreground">Facility dashboard preview</span>
           <span className="sr-only">A preview of the Medinex facility dashboard</span>
         </figcaption>
-        <img src={dashboardImg} alt="Medinex facility dashboard showing health records and daily operations" className="block h-auto w-full" loading="eager" />
+        <img src={dashboardImg} alt="Medinex facility dashboard showing health records and daily operations" className="block aspect-video h-auto w-full" loading="eager" />
       </figure>
 
       <a href="#for-facilities" className="mx-auto mt-8 inline-flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-primary">

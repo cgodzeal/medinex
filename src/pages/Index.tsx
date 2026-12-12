@@ -1,3 +1,5 @@
+import { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import Header from '@/components/Header';
 import SimpleHero from '@/components/home/SimpleHero';
 import SimpleStack from '@/components/home/SimpleStack';
@@ -12,6 +14,19 @@ import Footer from '@/components/Footer';
 import Seo from "@/components/Seo";
 
 const Index = () => {
+  const location = useLocation();
+
+  useEffect(() => {
+    const targetId = location.hash.slice(1);
+    if (!targetId) return;
+
+    window.requestAnimationFrame(() => {
+      window.requestAnimationFrame(() => {
+        document.getElementById(decodeURIComponent(targetId))?.scrollIntoView({ block: 'start' });
+      });
+    });
+  }, [location.hash]);
+
   return (
     <div className="min-h-screen">
       <Seo
