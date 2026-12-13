@@ -1,143 +1,187 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { PageHero, SectionHeading } from '@/components/ui/page-shell';
-import { Heart, Users, Target, Globe, Shield, ArrowUpRight } from 'lucide-react';
+import Seo from '@/components/Seo';
+import { Button } from '@/components/ui/button';
+import { Globe2, Heart, ShieldCheck, Target, Users, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import Seo from "@/components/Seo";
 
-const About = () => {
-  const values = [
-    { icon: Heart, title: 'Patient Centered', desc: 'Every decision improves outcomes and the lived experience of care.' },
-    { icon: Shield, title: 'Security First', desc: 'NDPA 2023 compliance and bank-grade encryption are non negotiable.' },
-    { icon: Users, title: 'Collaboration', desc: 'We connect providers so care is coordinated, not fragmented.' },
-  ];
+const principles = [
+  {
+    icon: Heart,
+    title: 'Care comes first',
+    description: 'We build around better care experiences for patients and the people who serve them.',
+  },
+  {
+    icon: ShieldCheck,
+    title: 'Trust is essential',
+    description: 'We take the responsibility of handling health information seriously, with privacy and security at the centre.',
+  },
+  {
+    icon: Users,
+    title: 'Progress is shared',
+    description: 'Connected providers can coordinate care and help patients move between services with less friction.',
+  },
+];
 
-  return (
-    <div className="min-h-screen bg-background">
-      <Seo
-        title="About - Medinex, Health Infactstructure for Africa."
-        description="The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa. One platform, complete records."
-        path="/about"
-      />
-      <Header />
+const About = () => (
+  <div className="min-h-screen bg-background">
+    <Seo
+      title="About - Medinex, Health Infactstructure for Africa."
+      description="The connected health data infrastructure for hospitals, clinics, pharmacies, laboratories, dental and eye clinics across Africa. One platform, complete records."
+      path="/about"
+    />
+    <Header />
 
-      <PageHero
-        index="01"
-        eyebrow="About Medinex"
-        title={
-          <>
-            Reimagining healthcare<br />
-            <span className="text-secondary">for Nigeria.</span>
-          </>
-        }
-        description="A unified digital health infrastructure for clinics, hospitals, laboratories and pharmacies across the country."
-        meta={[
-          { label: 'Headquarters', value: 'Lagos, Nigeria' },
-          { label: 'Founded', value: '2024' },
-          { label: 'Compliance', value: 'NDPA 2023' },
-        ]}
-      />
-
-      {/* Mission / Vision — split editorial */}
-      <section className="py-20 sm:py-28">
-        <div className="container-responsive">
-          <div className="grid grid-cols-12 gap-6">
-            <div className="col-span-12 lg:col-span-6">
-              <div className="h-full rounded-3xl border border-border bg-card p-10 sm:p-12 relative overflow-hidden">
-                <div className="absolute top-0 right-0 h-40 w-40 bg-secondary/8 rounded-full blur-3xl" />
-                <div className="relative">
-                  <div className="flex items-center justify-between mb-8">
-                    <span className="font-mono text-[10px] tracking-[0.25em] uppercase text-secondary">02 / Mission</span>
-                    <Target className="h-5 w-5 text-secondary" />
-                  </div>
-                  <h2 className="font-display text-3xl sm:text-4xl font-semibold text-foreground leading-tight mb-6">
-                    Empower providers and patients with unified medical records.
-                  </h2>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Secure, accessible records that improve diagnosis, treatment, and continuity of care for every Nigerian.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="col-span-12 lg:col-span-6 lg:mt-16">
-              <div className="h-full rounded-3xl bg-primary text-primary-foreground p-10 sm:p-12 relative overflow-hidden">
-                <div className="absolute -bottom-20 -right-10 h-60 w-60 bg-secondary/20 rounded-full blur-3xl" />
-                <div className="relative">
-                  <div className="flex items-center justify-between mb-8">
-                    <span className="font-mono text-[10px] tracking-[0.25em] uppercase text-secondary">03 / Vision</span>
-                    <Globe className="h-5 w-5 text-secondary" />
-                  </div>
-                  <h2 className="font-display text-3xl sm:text-4xl font-semibold leading-tight mb-6">
-                    Nigeria's leading digital health infrastructure.
-                  </h2>
-                  <p className="text-primary-foreground/65 leading-relaxed">
-                    Every clinic, hospital and lab connected through one seamless patient information system that drives smarter, life saving decisions.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Values */}
-      <section className="py-20 sm:py-28 bg-muted/40 border-y border-border">
-        <div className="container-responsive">
-          <SectionHeading
-            index="04"
-            eyebrow="What drives us"
-            title={<>Three principles. <span className="text-secondary">Zero compromise.</span></>}
-            description="The standards we hold ourselves to as we build the connective tissue of Nigerian healthcare."
-          />
-
-          <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-px bg-border rounded-3xl overflow-hidden">
-            {values.map((v, i) => (
-              <div key={v.title} className="bg-background p-10 group hover:bg-card transition-colors">
-                <div className="flex items-start justify-between mb-8">
-                  <span className="font-mono text-xs tracking-widest text-secondary">0{i + 1}</span>
-                  <v.icon className="h-6 w-6 text-secondary" />
-                </div>
-                <h3 className="font-display text-xl font-semibold text-foreground mb-3">{v.title}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed">{v.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-20 sm:py-28">
-        <div className="container-responsive">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-secondary via-secondary to-accent p-12 sm:p-16">
-            <div className="absolute top-0 right-0 h-72 w-72 bg-white/10 rounded-full blur-3xl" />
-            <div className="absolute bottom-0 left-0 h-52 w-52 bg-primary/30 rounded-full blur-3xl" />
-            <div className="relative grid grid-cols-12 gap-6 items-end">
-              <div className="col-span-12 lg:col-span-8">
-                <p className="font-mono text-[11px] tracking-[0.3em] uppercase text-secondary-foreground/70 mb-4">
-                  05 / Join us
-                </p>
-                <h3 className="font-display text-3xl sm:text-5xl font-semibold text-secondary-foreground leading-[1.05]">
-                  Help build the standard for connected healthcare in Nigeria.
-                </h3>
-              </div>
-              <div className="col-span-12 lg:col-span-4 flex lg:justify-end">
-                <Link
-                  to="/contact"
-                  className="group inline-flex items-center gap-3 rounded-full bg-primary text-primary-foreground px-7 py-4 font-semibold hover:opacity-90 transition"
-                >
-                  Get in touch
-                  <ArrowUpRight className="h-4 w-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition" />
+    <main>
+      <section className="border-b border-border bg-background">
+        <div className="container-responsive py-14 sm:py-20">
+          <div className="mx-auto max-w-4xl text-center">
+            <p className="inline-flex items-center gap-2 text-sm font-semibold text-primary">
+              <span className="h-2 w-2 rounded-full bg-secondary" aria-hidden="true" />
+              About Medinex
+            </p>
+            <h1 className="mx-auto mt-5 max-w-4xl font-display text-4xl font-semibold leading-tight text-foreground sm:text-5xl lg:text-6xl">
+              The health data infrastructure connecting care across Nigeria.
+            </h1>
+            <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+              Medinex brings health records and care providers together, giving facilities a stronger foundation for coordinated care and giving patients a more connected healthcare experience.
+            </p>
+            <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+              <Button asChild size="lg">
+                <Link to="/#for-facilities">
+                  For healthcare facilities <ArrowUpRight aria-hidden="true" />
                 </Link>
-              </div>
+              </Button>
+              <Button asChild size="lg" variant="outline">
+                <Link to="/#for-investors">
+                  For investors and partners <ArrowUpRight aria-hidden="true" />
+                </Link>
+              </Button>
+            </div>
+          </div>
+
+          <dl className="mx-auto mt-12 grid max-w-4xl grid-cols-1 border-y border-border sm:grid-cols-3">
+            <div className="border-b border-border py-5 text-center sm:border-b-0 sm:border-r">
+              <dt className="text-sm text-muted-foreground">Headquarters</dt>
+              <dd className="mt-1 font-semibold text-foreground">Lagos, Nigeria</dd>
+            </div>
+            <div className="border-b border-border py-5 text-center sm:border-b-0 sm:border-r">
+              <dt className="text-sm text-muted-foreground">Founded</dt>
+              <dd className="mt-1 font-semibold text-foreground">2024</dd>
+            </div>
+            <div className="py-5 text-center">
+              <dt className="text-sm text-muted-foreground">Privacy framework</dt>
+              <dd className="mt-1 font-semibold text-foreground">NDPA 2023</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section className="bg-muted/40 py-16 sm:py-20">
+        <div className="container-responsive">
+          <div className="mx-auto max-w-4xl">
+            <p className="text-sm font-semibold text-primary">One connected foundation</p>
+            <h2 className="mt-3 max-w-3xl font-display text-3xl font-semibold leading-tight text-foreground sm:text-4xl">
+              Built for the people moving healthcare forward.
+            </h2>
+            <div className="mt-10 grid gap-10 border-t border-border pt-8 md:grid-cols-2 md:gap-12">
+              <article>
+                <p className="text-sm font-semibold text-secondary">For facilities</p>
+                <h3 className="mt-3 font-display text-2xl font-semibold text-foreground">Better connected care, from one facility to the next.</h3>
+                <p className="mt-4 leading-relaxed text-muted-foreground">
+                  Medinex supports hospitals, clinics, pharmacies, laboratories, dental and eye clinics with connected records and pathways to collaborate, refer patients and coordinate services.
+                </p>
+                <Button asChild className="mt-5 px-0" variant="link">
+                  <Link to="/#for-facilities">Explore facility information <ArrowUpRight aria-hidden="true" /></Link>
+                </Button>
+              </article>
+
+              <article className="border-t border-border pt-8 md:border-l md:border-t-0 md:pl-12 md:pt-0">
+                <p className="text-sm font-semibold text-secondary">For investors and partners</p>
+                <h3 className="mt-3 font-display text-2xl font-semibold text-foreground">The shared data layer behind a stronger care network.</h3>
+                <p className="mt-4 leading-relaxed text-muted-foreground">
+                  We are building foundational infrastructure for a diverse healthcare ecosystem, where trusted connections between providers can make information more useful across the journey of care.
+                </p>
+                <Button asChild className="mt-5 px-0" variant="link">
+                  <Link to="/#for-investors">Explore the Medinex opportunity <ArrowUpRight aria-hidden="true" /></Link>
+                </Button>
+              </article>
             </div>
           </div>
         </div>
       </section>
 
-      <Footer />
-    </div>
-  );
-};
+      <section className="border-b border-border py-16 sm:py-20">
+        <div className="container-responsive">
+          <div className="mx-auto grid max-w-4xl gap-10 md:grid-cols-2 md:gap-16">
+            <article>
+              <div className="flex items-center gap-3 text-primary">
+                <Target className="h-5 w-5" aria-hidden="true" />
+                <p className="text-sm font-semibold">Our mission</p>
+              </div>
+              <h2 className="mt-4 font-display text-2xl font-semibold leading-snug text-foreground sm:text-3xl">
+                Empower providers and patients with unified medical records.
+              </h2>
+              <p className="mt-4 leading-relaxed text-muted-foreground">
+                Secure, accessible records that improve diagnosis, treatment and continuity of care for every Nigerian.
+              </p>
+            </article>
+            <article className="border-t border-border pt-8 md:border-l md:border-t-0 md:pl-12 md:pt-0">
+              <div className="flex items-center gap-3 text-primary">
+                <Globe2 className="h-5 w-5" aria-hidden="true" />
+                <p className="text-sm font-semibold">Our vision</p>
+              </div>
+              <h2 className="mt-4 font-display text-2xl font-semibold leading-snug text-foreground sm:text-3xl">
+                Nigeria’s leading digital health infrastructure.
+              </h2>
+              <p className="mt-4 leading-relaxed text-muted-foreground">
+                A connected healthcare system where clinics, hospitals and laboratories can support smarter decisions and better continuity of care.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 sm:py-20">
+        <div className="container-responsive">
+          <div className="mx-auto max-w-4xl">
+            <p className="text-sm font-semibold text-primary">What guides us</p>
+            <h2 className="mt-3 font-display text-3xl font-semibold text-foreground sm:text-4xl">Principles for connected healthcare.</h2>
+            <div className="mt-9 grid border-y border-border sm:grid-cols-3 sm:divide-x sm:divide-border">
+              {principles.map(({ icon: Icon, title, description }, index) => (
+                <article key={title} className="border-b border-border py-6 sm:border-b-0 sm:px-5 sm:first:pl-0 sm:last:pr-0">
+                  <div className="flex items-center justify-between">
+                    <span className="text-sm font-semibold text-secondary">0{index + 1}</span>
+                    <Icon className="h-5 w-5 text-primary" aria-hidden="true" />
+                  </div>
+                  <h3 className="mt-5 font-display text-xl font-semibold text-foreground">{title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{description}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-primary py-12 text-primary-foreground sm:py-16">
+        <div className="container-responsive">
+          <div className="mx-auto flex max-w-4xl flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+            <div className="max-w-2xl">
+              <p className="text-sm font-semibold text-primary-foreground/75">Build with Medinex</p>
+              <h2 className="mt-2 font-display text-3xl font-semibold leading-tight sm:text-4xl">
+                Help shape the future of connected healthcare.
+              </h2>
+            </div>
+            <Button asChild size="lg" variant="secondary" className="shrink-0">
+              <Link to="/contact">Get in touch <ArrowUpRight aria-hidden="true" /></Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <Footer />
+  </div>
+);
 
 export default About;
